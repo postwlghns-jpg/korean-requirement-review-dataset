@@ -1,0 +1,61 @@
+﻿sample_id,group_id,domain,old_requirement,new_requirement,submission,change_type,label,evidence,reason,source_type,data_family,split
+S0019,G006,과제,보고서 분량 기준은 10쪽 이상이어야 한다.,보고서 분량 기준은 12쪽 이상이어야 한다.,보고서 분량: 10쪽.,STRENGTHEN,MODIFY,보고서 분량: 10쪽.,현재 수치 10쪽이 요구 기준 12쪽 이상을 충족하지 못한다.,RULE_GENERATED,MIN,validation
+S0020,G006,과제,보고서 분량 기준은 10쪽 이상이어야 한다.,보고서 분량 기준은 8쪽 이상이어야 한다.,보고서 분량: 10쪽.,RELAX,KEEP,보고서 분량: 10쪽.,현재 수치 10쪽이 요구 기준 8쪽 이상을 충족한다.,RULE_GENERATED,MIN,validation
+S0021,G006,과제,보고서 분량 기준은 10쪽 이상이어야 한다.,보고서 분량 기준은 10쪽 이상이어야 한다.,보고서 분량: 10쪽.,UNCHANGED,KEEP,보고서 분량: 10쪽.,현재 수치 10쪽이 요구 기준 10쪽 이상을 충족한다.,RULE_GENERATED,MIN,validation
+S0022,G006,과제,,보고서 분량 기준은 8쪽 이상이어야 한다.,보고서 분량: 10쪽.,ADD,KEEP,보고서 분량: 10쪽.,현재 수치 10쪽이 요구 기준 8쪽 이상을 충족한다.,RULE_GENERATED,MIN,validation
+S0023,G006,과제,,목차를 포함할 것.,보고서 분량: 10쪽.,ADD,ADD_CONTENT,,새롭게 추가된 요구사항의 관련 내용이 존재하지 않는다.,RULE_GENERATED,MIN,validation
+S0024,G006,과제,보고서 분량 기준은 10쪽 이상이어야 한다.,,보고서 분량: 10쪽.,DELETE,NOT_REQUIRED,,기존 요구사항이 삭제되었다.,RULE_GENERATED,MIN,validation
+S0043,G010,프로젝트,구현 기능 수 기준은 5개 이상이어야 한다.,구현 기능 수 기준은 6개 이상이어야 한다.,구현 기능 수: 6개.,STRENGTHEN,KEEP,구현 기능 수: 6개.,현재 수치 6개이 요구 기준 6개 이상을 충족한다.,RULE_GENERATED,MIN,validation
+S0044,G010,프로젝트,구현 기능 수 기준은 5개 이상이어야 한다.,구현 기능 수 기준은 4개 이상이어야 한다.,구현 기능 수: 6개.,RELAX,KEEP,구현 기능 수: 6개.,현재 수치 6개이 요구 기준 4개 이상을 충족한다.,RULE_GENERATED,MIN,validation
+S0045,G010,프로젝트,구현 기능 수 기준은 5개 이상이어야 한다.,구현 기능 수 기준은 5개 이상이어야 한다.,구현 기능 수: 6개.,UNCHANGED,KEEP,구현 기능 수: 6개.,현재 수치 6개이 요구 기준 5개 이상을 충족한다.,RULE_GENERATED,MIN,validation
+S0046,G010,프로젝트,,구현 기능 수 기준은 5개 이상이어야 한다.,구현 기능 수: 6개.,ADD,KEEP,구현 기능 수: 6개.,현재 수치 6개이 요구 기준 5개 이상을 충족한다.,RULE_GENERATED,MIN,validation
+S0047,G010,프로젝트,,설치 방법을 작성할 것.,구현 기능 수: 6개.,ADD,ADD_CONTENT,,새롭게 추가된 요구사항의 관련 내용이 존재하지 않는다.,RULE_GENERATED,MIN,validation
+S0048,G010,프로젝트,구현 기능 수 기준은 5개 이상이어야 한다.,,구현 기능 수: 6개.,DELETE,NOT_REQUIRED,,기존 요구사항이 삭제되었다.,RULE_GENERATED,MIN,validation
+S0061,G013,업무,설문 참여자 수 기준은 70명 이상이어야 한다.,설문 참여자 수 기준은 80명 이상이어야 한다.,설문 참여자 수: 50명.,STRENGTHEN,MODIFY,설문 참여자 수: 50명.,현재 수치 50명이 요구 기준 80명 이상을 충족하지 못한다.,RULE_GENERATED,MIN,validation
+S0062,G013,업무,설문 참여자 수 기준은 70명 이상이어야 한다.,설문 참여자 수 기준은 60명 이상이어야 한다.,설문 참여자 수: 50명.,RELAX,MODIFY,설문 참여자 수: 50명.,현재 수치 50명이 요구 기준 60명 이상을 충족하지 못한다.,RULE_GENERATED,MIN,validation
+S0063,G013,업무,설문 참여자 수 기준은 70명 이상이어야 한다.,설문 참여자 수 기준은 70명 이상이어야 한다.,설문 참여자 수: 50명.,UNCHANGED,MODIFY,설문 참여자 수: 50명.,현재 수치 50명이 요구 기준 70명 이상을 충족하지 못한다.,RULE_GENERATED,MIN,validation
+S0064,G013,업무,,설문 참여자 수 기준은 60명 이상이어야 한다.,설문 참여자 수: 50명.,ADD,MODIFY,설문 참여자 수: 50명.,현재 수치 50명이 요구 기준 60명 이상을 충족하지 못한다.,RULE_GENERATED,MIN,validation
+S0065,G013,업무,,설문 문항을 첨부할 것.,설문 참여자 수: 50명.,ADD,ADD_CONTENT,,새롭게 추가된 요구사항의 관련 내용이 존재하지 않는다.,RULE_GENERATED,MIN,validation
+S0066,G013,업무,설문 참여자 수 기준은 70명 이상이어야 한다.,,설문 참여자 수: 50명.,DELETE,NOT_REQUIRED,,기존 요구사항이 삭제되었다.,RULE_GENERATED,MIN,validation
+S0079,G016,과제,초록 분량 기준은 400자 이하이어야 한다.,초록 분량 기준은 350자 이하이어야 한다.,초록 분량: 400자.,STRENGTHEN,MODIFY,초록 분량: 400자.,현재 수치 400자이 요구 기준 350자 이하를 충족하지 못한다.,RULE_GENERATED,MAX,validation
+S0080,G016,과제,초록 분량 기준은 400자 이하이어야 한다.,초록 분량 기준은 450자 이하이어야 한다.,초록 분량: 400자.,RELAX,KEEP,초록 분량: 400자.,현재 수치 400자이 요구 기준 450자 이하를 충족한다.,RULE_GENERATED,MAX,validation
+S0081,G016,과제,초록 분량 기준은 400자 이하이어야 한다.,초록 분량 기준은 400자 이하이어야 한다.,초록 분량: 400자.,UNCHANGED,KEEP,초록 분량: 400자.,현재 수치 400자이 요구 기준 400자 이하를 충족한다.,RULE_GENERATED,MAX,validation
+S0082,G016,과제,,초록 분량 기준은 350자 이하이어야 한다.,초록 분량: 400자.,ADD,MODIFY,초록 분량: 400자.,현재 수치 400자이 요구 기준 350자 이하를 충족하지 못한다.,RULE_GENERATED,MAX,validation
+S0083,G016,과제,,핵심어를 포함할 것.,초록 분량: 400자.,ADD,ADD_CONTENT,,새롭게 추가된 요구사항의 관련 내용이 존재하지 않는다.,RULE_GENERATED,MAX,validation
+S0084,G016,과제,초록 분량 기준은 400자 이하이어야 한다.,,초록 분량: 400자.,DELETE,NOT_REQUIRED,,기존 요구사항이 삭제되었다.,RULE_GENERATED,MAX,validation
+S0121,G023,업무,회의 시간 기준은 80분 이하이어야 한다.,회의 시간 기준은 70분 이하이어야 한다.,회의 시간: 60분.,STRENGTHEN,KEEP,회의 시간: 60분.,현재 수치 60분이 요구 기준 70분 이하를 충족한다.,RULE_GENERATED,MAX,validation
+S0122,G023,업무,회의 시간 기준은 80분 이하이어야 한다.,회의 시간 기준은 90분 이하이어야 한다.,회의 시간: 60분.,RELAX,KEEP,회의 시간: 60분.,현재 수치 60분이 요구 기준 90분 이하를 충족한다.,RULE_GENERATED,MAX,validation
+S0123,G023,업무,회의 시간 기준은 80분 이하이어야 한다.,회의 시간 기준은 80분 이하이어야 한다.,회의 시간: 60분.,UNCHANGED,KEEP,회의 시간: 60분.,현재 수치 60분이 요구 기준 80분 이하를 충족한다.,RULE_GENERATED,MAX,validation
+S0124,G023,업무,,회의 시간 기준은 70분 이하이어야 한다.,회의 시간: 60분.,ADD,KEEP,회의 시간: 60분.,현재 수치 60분이 요구 기준 70분 이하를 충족한다.,RULE_GENERATED,MAX,validation
+S0125,G023,업무,,회의록을 작성할 것.,회의 시간: 60분.,ADD,ADD_CONTENT,,새롭게 추가된 요구사항의 관련 내용이 존재하지 않는다.,RULE_GENERATED,MAX,validation
+S0126,G023,업무,회의 시간 기준은 80분 이하이어야 한다.,,회의 시간: 60분.,DELETE,NOT_REQUIRED,,기존 요구사항이 삭제되었다.,RULE_GENERATED,MAX,validation
+S0133,G025,과제,정확도 평가 항목을 포함할 것.,정확도 평가 및 F1-score 평가 항목을 모두 포함할 것.,Accuracy는 0.83이다.,STRENGTHEN,MODIFY,Accuracy는 0.83이다.,복합 조건 중 일부만 충족한다.,RULE_GENERATED,SEMANTIC,validation
+S0134,G025,과제,정확도 평가 항목을 포함할 것.,정확도 평가 또는 F1-score 평가 중 하나 이상을 포함할 것.,Accuracy는 0.83이다.,RELAX,KEEP,Accuracy는 0.83이다.,선택 조건의 충족 여부를 판단하였다.,RULE_GENERATED,SEMANTIC,validation
+S0135,G025,과제,정확도 평가 항목을 포함할 것.,정확도 평가 항목을 포함할 것.,Accuracy는 0.83이다.,UNCHANGED,KEEP,Accuracy는 0.83이다.,기존 단일 조건의 충족 여부를 판단하였다.,RULE_GENERATED,SEMANTIC,validation
+S0136,G025,과제,,F1-score 평가 항목을 포함할 것.,Accuracy는 0.83이다.,ADD,ADD_CONTENT,,추가된 조건의 관련 내용 존재 여부를 판단하였다.,RULE_GENERATED,SEMANTIC,validation
+S0137,G025,과제,,혼동 행렬을 포함할 것.,Accuracy는 0.83이다.,ADD,ADD_CONTENT,,새로운 요구사항의 관련 내용이 누락되었다.,RULE_GENERATED,SEMANTIC,validation
+S0138,G025,과제,정확도 평가 항목을 포함할 것.,,Accuracy는 0.83이다.,DELETE,NOT_REQUIRED,,기존 요구사항이 삭제되었다.,RULE_GENERATED,SEMANTIC,validation
+S0169,G031,과제,모델 설명 항목을 포함할 것.,모델 설명 및 데이터 전처리 설명 항목을 모두 포함할 것.,Transformer 구조의 모델을 사용하였다. 중복 문장과 결측값을 제거하였다.,STRENGTHEN,KEEP,Transformer 구조의 모델을 사용하였다. 중복 문장과 결측값을 제거하였다.,두 조건을 모두 충족한다.,RULE_GENERATED,SEMANTIC,validation
+S0170,G031,과제,모델 설명 항목을 포함할 것.,모델 설명 또는 데이터 전처리 설명 중 하나 이상을 포함할 것.,Transformer 구조의 모델을 사용하였다. 중복 문장과 결측값을 제거하였다.,RELAX,KEEP,Transformer 구조의 모델을 사용하였다.,선택 조건의 충족 여부를 판단하였다.,RULE_GENERATED,SEMANTIC,validation
+S0171,G031,과제,모델 설명 항목을 포함할 것.,모델 설명 항목을 포함할 것.,Transformer 구조의 모델을 사용하였다. 중복 문장과 결측값을 제거하였다.,UNCHANGED,KEEP,Transformer 구조의 모델을 사용하였다.,기존 단일 조건의 충족 여부를 판단하였다.,RULE_GENERATED,SEMANTIC,validation
+S0172,G031,과제,,데이터 전처리 설명 항목을 포함할 것.,Transformer 구조의 모델을 사용하였다. 중복 문장과 결측값을 제거하였다.,ADD,KEEP,중복 문장과 결측값을 제거하였다.,추가된 조건의 관련 내용 존재 여부를 판단하였다.,RULE_GENERATED,SEMANTIC,validation
+S0173,G031,과제,,모델 학습 시간을 기록할 것.,Transformer 구조의 모델을 사용하였다. 중복 문장과 결측값을 제거하였다.,ADD,ADD_CONTENT,,새로운 요구사항의 관련 내용이 누락되었다.,RULE_GENERATED,SEMANTIC,validation
+S0174,G031,과제,모델 설명 항목을 포함할 것.,,Transformer 구조의 모델을 사용하였다. 중복 문장과 결측값을 제거하였다.,DELETE,NOT_REQUIRED,,기존 요구사항이 삭제되었다.,RULE_GENERATED,SEMANTIC,validation
+S0205,G037,프로젝트,사용자 등록 항목을 포함할 것.,사용자 등록 및 사용자 삭제 항목을 모두 포함할 것.,신규 계정을 데이터베이스에 추가한다.,STRENGTHEN,MODIFY,신규 계정을 데이터베이스에 추가한다.,복합 조건 중 일부만 충족한다.,RULE_GENERATED,SEMANTIC,validation
+S0206,G037,프로젝트,사용자 등록 항목을 포함할 것.,사용자 등록 또는 사용자 삭제 중 하나 이상을 포함할 것.,신규 계정을 데이터베이스에 추가한다.,RELAX,KEEP,신규 계정을 데이터베이스에 추가한다.,선택 조건의 충족 여부를 판단하였다.,RULE_GENERATED,SEMANTIC,validation
+S0207,G037,프로젝트,사용자 등록 항목을 포함할 것.,사용자 등록 항목을 포함할 것.,신규 계정을 데이터베이스에 추가한다.,UNCHANGED,KEEP,신규 계정을 데이터베이스에 추가한다.,기존 단일 조건의 충족 여부를 판단하였다.,RULE_GENERATED,SEMANTIC,validation
+S0208,G037,프로젝트,,사용자 삭제 항목을 포함할 것.,신규 계정을 데이터베이스에 추가한다.,ADD,ADD_CONTENT,,추가된 조건의 관련 내용 존재 여부를 판단하였다.,RULE_GENERATED,SEMANTIC,validation
+S0209,G037,프로젝트,,계정 복구 기능을 포함할 것.,신규 계정을 데이터베이스에 추가한다.,ADD,ADD_CONTENT,,새로운 요구사항의 관련 내용이 누락되었다.,RULE_GENERATED,SEMANTIC,validation
+S0210,G037,프로젝트,사용자 등록 항목을 포함할 것.,,신규 계정을 데이터베이스에 추가한다.,DELETE,NOT_REQUIRED,,기존 요구사항이 삭제되었다.,RULE_GENERATED,SEMANTIC,validation
+S0217,G039,업무,매출 분석 항목을 포함할 것.,매출 분석 및 비용 분석 항목을 모두 포함할 것.,이번 분기 매출은 전분기보다 증가하였다. 운영 비용의 주요 증가 원인을 분석하였다.,STRENGTHEN,KEEP,이번 분기 매출은 전분기보다 증가하였다. 운영 비용의 주요 증가 원인을 분석하였다.,두 조건을 모두 충족한다.,RULE_GENERATED,SEMANTIC,validation
+S0218,G039,업무,매출 분석 항목을 포함할 것.,매출 분석 또는 비용 분석 중 하나 이상을 포함할 것.,이번 분기 매출은 전분기보다 증가하였다. 운영 비용의 주요 증가 원인을 분석하였다.,RELAX,KEEP,이번 분기 매출은 전분기보다 증가하였다.,선택 조건의 충족 여부를 판단하였다.,RULE_GENERATED,SEMANTIC,validation
+S0219,G039,업무,매출 분석 항목을 포함할 것.,매출 분석 항목을 포함할 것.,이번 분기 매출은 전분기보다 증가하였다. 운영 비용의 주요 증가 원인을 분석하였다.,UNCHANGED,KEEP,이번 분기 매출은 전분기보다 증가하였다.,기존 단일 조건의 충족 여부를 판단하였다.,RULE_GENERATED,SEMANTIC,validation
+S0220,G039,업무,,비용 분석 항목을 포함할 것.,이번 분기 매출은 전분기보다 증가하였다. 운영 비용의 주요 증가 원인을 분석하였다.,ADD,KEEP,운영 비용의 주요 증가 원인을 분석하였다.,추가된 조건의 관련 내용 존재 여부를 판단하였다.,RULE_GENERATED,SEMANTIC,validation
+S0221,G039,업무,,현금 흐름을 분석할 것.,이번 분기 매출은 전분기보다 증가하였다. 운영 비용의 주요 증가 원인을 분석하였다.,ADD,ADD_CONTENT,,새로운 요구사항의 관련 내용이 누락되었다.,RULE_GENERATED,SEMANTIC,validation
+S0222,G039,업무,매출 분석 항목을 포함할 것.,,이번 분기 매출은 전분기보다 증가하였다. 운영 비용의 주요 증가 원인을 분석하였다.,DELETE,NOT_REQUIRED,,기존 요구사항이 삭제되었다.,RULE_GENERATED,SEMANTIC,validation
+S0235,G042,업무,교육 일정 항목을 포함할 것.,교육 일정 및 교육 대상 항목을 모두 포함할 것.,신규 입사자를 대상으로 진행한다.,STRENGTHEN,MODIFY,신규 입사자를 대상으로 진행한다.,복합 조건 중 일부만 충족한다.,RULE_GENERATED,SEMANTIC,validation
+S0236,G042,업무,교육 일정 항목을 포함할 것.,교육 일정 또는 교육 대상 중 하나 이상을 포함할 것.,신규 입사자를 대상으로 진행한다.,RELAX,KEEP,신규 입사자를 대상으로 진행한다.,선택 조건의 충족 여부를 판단하였다.,RULE_GENERATED,SEMANTIC,validation
+S0237,G042,업무,교육 일정 항목을 포함할 것.,교육 일정 항목을 포함할 것.,신규 입사자를 대상으로 진행한다.,UNCHANGED,ADD_CONTENT,,기존 단일 조건의 충족 여부를 판단하였다.,RULE_GENERATED,SEMANTIC,validation
+S0238,G042,업무,,교육 대상 항목을 포함할 것.,신규 입사자를 대상으로 진행한다.,ADD,KEEP,신규 입사자를 대상으로 진행한다.,추가된 조건의 관련 내용 존재 여부를 판단하였다.,RULE_GENERATED,SEMANTIC,validation
+S0239,G042,업무,,교육 비용을 명시할 것.,신규 입사자를 대상으로 진행한다.,ADD,ADD_CONTENT,,새로운 요구사항의 관련 내용이 누락되었다.,RULE_GENERATED,SEMANTIC,validation
+S0240,G042,업무,교육 일정 항목을 포함할 것.,,신규 입사자를 대상으로 진행한다.,DELETE,NOT_REQUIRED,,기존 요구사항이 삭제되었다.,RULE_GENERATED,SEMANTIC,validation

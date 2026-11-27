@@ -1,0 +1,65 @@
+﻿sample_id,group_id,domain,old_requirement,new_requirement,submission,change_type,label,evidence,reason,source_type,data_family,split
+S0253,G045,과제,본문을 8쪽 이상 작성해야 한다.,본문을 최소 12쪽 작성해야 한다.,본문은 총 9쪽으로 구성하였다. 표지와 목차는 본문 분량에 포함하지 않았다.,STRENGTHEN,MODIFY,본문은 총 9쪽으로 구성하였다.,본문이 3쪽 부족하다.,INDEPENDENT_TEST,INDEPENDENT_TEST,test
+S0254,G045,과제,본문을 8쪽 이상 작성해야 한다.,본문은 6쪽 이상이면 된다.,본문은 총 9쪽으로 구성하였다. 표지와 목차는 본문 분량에 포함하지 않았다.,RELAX,KEEP,본문은 총 9쪽으로 구성하였다.,완화된 분량 조건을 충족한다.,INDEPENDENT_TEST,INDEPENDENT_TEST,test
+S0255,G045,과제,,부록에 실험 원본을 첨부해야 한다.,본문은 총 9쪽으로 구성하였다. 표지와 목차는 본문 분량에 포함하지 않았다.,ADD,ADD_CONTENT,,부록 관련 내용이 없다.,INDEPENDENT_TEST,INDEPENDENT_TEST,test
+S0256,G045,과제,본문을 8쪽 이상 작성해야 한다.,,본문은 총 9쪽으로 구성하였다. 표지와 목차는 본문 분량에 포함하지 않았다.,DELETE,NOT_REQUIRED,,본문 분량 조건이 삭제되었다.,INDEPENDENT_TEST,INDEPENDENT_TEST,test
+S0257,G046,프로젝트,평균 응답 시간은 2초 이하여야 한다.,평균 응답 시간은 1000ms를 넘으면 안 된다.,측정 결과 평균 응답 시간은 1.5초였다. 모든 요청은 정상적으로 처리되었다.,STRENGTHEN,MODIFY,측정 결과 평균 응답 시간은 1.5초였다.,1.5초는 1500ms이므로 기준을 초과한다.,INDEPENDENT_TEST,INDEPENDENT_TEST,test
+S0258,G046,프로젝트,평균 응답 시간은 2초 이하여야 한다.,평균 응답 시간은 최대 3초까지 허용한다.,측정 결과 평균 응답 시간은 1.5초였다. 모든 요청은 정상적으로 처리되었다.,RELAX,KEEP,측정 결과 평균 응답 시간은 1.5초였다.,응답 시간이 허용 범위에 포함된다.,INDEPENDENT_TEST,INDEPENDENT_TEST,test
+S0259,G046,프로젝트,평균 응답 시간은 2초 이하여야 한다.,평균 응답 시간은 2초 이하여야 한다.,측정 결과 평균 응답 시간은 1.5초였다. 모든 요청은 정상적으로 처리되었다.,UNCHANGED,KEEP,측정 결과 평균 응답 시간은 1.5초였다.,응답 시간 조건을 충족한다.,INDEPENDENT_TEST,INDEPENDENT_TEST,test
+S0260,G046,프로젝트,,최대 동시 접속자 수를 기록해야 한다.,측정 결과 평균 응답 시간은 1.5초였다. 모든 요청은 정상적으로 처리되었다.,ADD,ADD_CONTENT,,동시 접속자 수가 기록되지 않았다.,INDEPENDENT_TEST,INDEPENDENT_TEST,test
+S0261,G047,프로젝트,구현 기능은 5개 이상 10개 이하로 구성한다.,구현 기능 수는 6개에서 9개 사이로 제한한다.,프로그램은 총 8개의 기능을 제공한다.,STRENGTHEN,KEEP,프로그램은 총 8개의 기능을 제공한다.,강화된 범위에도 포함된다.,INDEPENDENT_TEST,INDEPENDENT_TEST,test
+S0262,G047,프로젝트,구현 기능은 5개 이상 10개 이하로 구성한다.,구현 기능 수는 3개부터 12개까지 허용한다.,프로그램은 총 8개의 기능을 제공한다.,RELAX,KEEP,프로그램은 총 8개의 기능을 제공한다.,완화된 범위를 충족한다.,INDEPENDENT_TEST,INDEPENDENT_TEST,test
+S0263,G047,프로젝트,,기능별 실행 화면을 첨부한다.,프로그램은 총 8개의 기능을 제공한다.,ADD,ADD_CONTENT,,실행 화면에 대한 내용이 없다.,INDEPENDENT_TEST,INDEPENDENT_TEST,test
+S0264,G047,프로젝트,구현 기능은 5개 이상 10개 이하로 구성한다.,,프로그램은 총 8개의 기능을 제공한다.,DELETE,NOT_REQUIRED,,기능 수 제한이 삭제되었다.,INDEPENDENT_TEST,INDEPENDENT_TEST,test
+S0265,G048,과제,제출 파일은 15MB 이하로 제한한다.,제출 파일의 최대 허용 크기는 10MB이다.,최종 제출 파일의 크기는 18MB이다. 파일 형식은 PDF이다.,STRENGTHEN,MODIFY,최종 제출 파일의 크기는 18MB이다.,파일 크기를 줄여야 한다.,INDEPENDENT_TEST,INDEPENDENT_TEST,test
+S0266,G048,과제,제출 파일은 15MB 이하로 제한한다.,제출 파일은 20MB까지 허용한다.,최종 제출 파일의 크기는 18MB이다. 파일 형식은 PDF이다.,RELAX,KEEP,최종 제출 파일의 크기는 18MB이다.,완화된 제한을 충족한다.,INDEPENDENT_TEST,INDEPENDENT_TEST,test
+S0267,G048,과제,제출 파일은 15MB 이하로 제한한다.,제출 파일은 15MB 이하로 제한한다.,최종 제출 파일의 크기는 18MB이다. 파일 형식은 PDF이다.,UNCHANGED,MODIFY,최종 제출 파일의 크기는 18MB이다.,기존 제한도 충족하지 못한다.,INDEPENDENT_TEST,INDEPENDENT_TEST,test
+S0268,G048,과제,제출 파일은 15MB 이하로 제한한다.,,최종 제출 파일의 크기는 18MB이다. 파일 형식은 PDF이다.,DELETE,NOT_REQUIRED,,파일 크기 제한이 없어졌다.,INDEPENDENT_TEST,INDEPENDENT_TEST,test
+S0269,G049,프로젝트,분석 프로그램을 Python으로 구현해야 한다.,분석 프로그램의 Python 버전과 R 버전을 모두 구현해야 한다.,분석 프로그램은 R 언어로 구현하였다. 데이터 시각화 기능도 구현하였다.,STRENGTHEN,MODIFY,분석 프로그램은 R 언어로 구현하였다.,R 버전은 있으나 Python 버전이 없다.,INDEPENDENT_TEST,INDEPENDENT_TEST,test
+S0270,G049,프로젝트,분석 프로그램을 Python으로 구현해야 한다.,분석 프로그램은 Python 또는 R 중 하나로 구현하면 된다.,분석 프로그램은 R 언어로 구현하였다. 데이터 시각화 기능도 구현하였다.,RELAX,KEEP,분석 프로그램은 R 언어로 구현하였다.,허용된 언어 중 하나를 사용하였다.,INDEPENDENT_TEST,INDEPENDENT_TEST,test
+S0271,G049,프로젝트,분석 프로그램을 Python으로 구현해야 한다.,분석 프로그램을 Python으로 구현해야 한다.,분석 프로그램은 R 언어로 구현하였다. 데이터 시각화 기능도 구현하였다.,UNCHANGED,MODIFY,분석 프로그램은 R 언어로 구현하였다.,구현 언어가 요구사항과 다르다.,INDEPENDENT_TEST,INDEPENDENT_TEST,test
+S0272,G049,프로젝트,,데이터 정제 방법을 설명해야 한다.,분석 프로그램은 R 언어로 구현하였다. 데이터 시각화 기능도 구현하였다.,ADD,ADD_CONTENT,,데이터 정제 방법이 없다.,INDEPENDENT_TEST,INDEPENDENT_TEST,test
+S0273,G050,과제,데이터 출처를 명시해야 한다.,데이터 출처와 수집 날짜를 모두 명시해야 한다.,공공데이터포털의 공개 자료를 활용하였다. 중복 자료를 제거한 후 분석하였다.,STRENGTHEN,MODIFY,공공데이터포털의 공개 자료를 활용하였다.,출처는 있지만 수집 날짜가 없다.,INDEPENDENT_TEST,INDEPENDENT_TEST,test
+S0274,G050,과제,데이터 출처를 명시해야 한다.,데이터 출처 또는 수집 방법 중 하나를 설명하면 된다.,공공데이터포털의 공개 자료를 활용하였다. 중복 자료를 제거한 후 분석하였다.,RELAX,KEEP,공공데이터포털의 공개 자료를 활용하였다.,출처를 명시하였다.,INDEPENDENT_TEST,INDEPENDENT_TEST,test
+S0275,G050,과제,,데이터를 수집한 날짜를 기록해야 한다.,공공데이터포털의 공개 자료를 활용하였다. 중복 자료를 제거한 후 분석하였다.,ADD,ADD_CONTENT,,수집 날짜가 누락되었다.,INDEPENDENT_TEST,INDEPENDENT_TEST,test
+S0276,G050,과제,데이터 출처를 명시해야 한다.,,공공데이터포털의 공개 자료를 활용하였다. 중복 자료를 제거한 후 분석하였다.,DELETE,NOT_REQUIRED,,출처 명시 조건이 삭제되었다.,INDEPENDENT_TEST,INDEPENDENT_TEST,test
+S0277,G051,업무,실명과 이메일 주소를 모두 제거해야 한다.,"실명, 이메일 주소, 전화번호를 모두 제거해야 한다.",실명은 삭제했고 이메일 주소는 내부 검수용으로 남겼다.,STRENGTHEN,MODIFY,실명은 삭제했고 이메일 주소는 내부 검수용으로 남겼다.,이메일 주소가 남아 있다.,INDEPENDENT_TEST,INDEPENDENT_TEST,test
+S0278,G051,업무,실명과 이메일 주소를 모두 제거해야 한다.,실명만 제거하면 된다.,실명은 삭제했고 이메일 주소는 내부 검수용으로 남겼다.,RELAX,KEEP,실명은 삭제했고 이메일 주소는 내부 검수용으로 남겼다.,실명이 이미 삭제되었다.,INDEPENDENT_TEST,INDEPENDENT_TEST,test
+S0279,G051,업무,실명과 이메일 주소를 모두 제거해야 한다.,실명과 이메일 주소를 모두 제거해야 한다.,실명은 삭제했고 이메일 주소는 내부 검수용으로 남겼다.,UNCHANGED,MODIFY,실명은 삭제했고 이메일 주소는 내부 검수용으로 남겼다.,이메일 주소를 추가로 제거해야 한다.,INDEPENDENT_TEST,INDEPENDENT_TEST,test
+S0280,G051,업무,실명과 이메일 주소를 모두 제거해야 한다.,,실명은 삭제했고 이메일 주소는 내부 검수용으로 남겼다.,DELETE,NOT_REQUIRED,,해당 가상 검수 조건이 삭제되었다.,INDEPENDENT_TEST,INDEPENDENT_TEST,test
+S0281,G052,업무,보안 점검 일정을 기재해야 한다.,보안 점검 일정과 실제 점검 결과를 모두 기재해야 한다.,보안 점검은 다음 달에 실시할 예정이다. 점검 결과는 아직 작성하지 않았다.,STRENGTHEN,MODIFY,보안 점검은 다음 달에 실시할 예정이다.,일정은 있지만 실제 점검 결과가 없다.,INDEPENDENT_TEST,INDEPENDENT_TEST,test
+S0282,G052,업무,보안 점검 일정을 기재해야 한다.,보안 점검 일정 또는 점검 결과 중 하나를 작성하면 된다.,보안 점검은 다음 달에 실시할 예정이다. 점검 결과는 아직 작성하지 않았다.,RELAX,KEEP,보안 점검은 다음 달에 실시할 예정이다.,점검 일정이 존재한다.,INDEPENDENT_TEST,INDEPENDENT_TEST,test
+S0283,G052,업무,보안 점검 일정을 기재해야 한다.,보안 점검 일정을 기재해야 한다.,보안 점검은 다음 달에 실시할 예정이다. 점검 결과는 아직 작성하지 않았다.,UNCHANGED,KEEP,보안 점검은 다음 달에 실시할 예정이다.,기존 일정 조건을 충족한다.,INDEPENDENT_TEST,INDEPENDENT_TEST,test
+S0284,G052,업무,,보안 점검 담당자를 지정해야 한다.,보안 점검은 다음 달에 실시할 예정이다. 점검 결과는 아직 작성하지 않았다.,ADD,ADD_CONTENT,,담당자 정보가 없다.,INDEPENDENT_TEST,INDEPENDENT_TEST,test
+S0285,G053,프로젝트,설치 방법과 실행 방법을 모두 설명해야 한다.,"설치, 실행, 삭제 방법을 모두 설명해야 한다.",설치는 pip install 명령으로 진행한다.,STRENGTHEN,MODIFY,설치는 pip install 명령으로 진행한다.,설치 방법만 작성되어 있다.,INDEPENDENT_TEST,INDEPENDENT_TEST,test
+S0286,G053,프로젝트,설치 방법과 실행 방법을 모두 설명해야 한다.,설치 방법과 실행 방법 중 하나 이상을 설명해야 한다.,설치는 pip install 명령으로 진행한다.,RELAX,KEEP,설치는 pip install 명령으로 진행한다.,설치 방법이 존재한다.,INDEPENDENT_TEST,INDEPENDENT_TEST,test
+S0287,G053,프로젝트,설치 방법과 실행 방법을 모두 설명해야 한다.,설치 방법과 실행 방법을 모두 설명해야 한다.,설치는 pip install 명령으로 진행한다.,UNCHANGED,MODIFY,설치는 pip install 명령으로 진행한다.,실행 방법이 누락되었다.,INDEPENDENT_TEST,INDEPENDENT_TEST,test
+S0288,G053,프로젝트,설치 방법과 실행 방법을 모두 설명해야 한다.,,설치는 pip install 명령으로 진행한다.,DELETE,NOT_REQUIRED,,설치 및 실행 방법에 관한 요구사항이 삭제되었다.,INDEPENDENT_TEST,INDEPENDENT_TEST,test
+S0289,G054,업무,원본 이미지의 외부 공유를 금지한다.,원본 이미지와 메타데이터 모두 외부 공유를 금지한다.,원본 이미지는 사내에서만 공유한다. 이미지의 메타데이터는 외부 업체에 전달한다.,STRENGTHEN,MODIFY,이미지의 메타데이터는 외부 업체에 전달한다.,메타데이터가 외부로 전달된다.,INDEPENDENT_TEST,INDEPENDENT_TEST,test
+S0290,G054,업무,원본 이미지의 외부 공유를 금지한다.,원본 이미지는 사내 또는 승인된 외부 기관에 공유할 수 있다.,원본 이미지는 사내에서만 공유한다. 이미지의 메타데이터는 외부 업체에 전달한다.,RELAX,KEEP,원본 이미지는 사내에서만 공유한다.,사내 공유는 허용 범위에 포함된다.,INDEPENDENT_TEST,INDEPENDENT_TEST,test
+S0291,G054,업무,원본 이미지의 외부 공유를 금지한다.,원본 이미지의 외부 공유를 금지한다.,원본 이미지는 사내에서만 공유한다. 이미지의 메타데이터는 외부 업체에 전달한다.,UNCHANGED,KEEP,원본 이미지는 사내에서만 공유한다.,원본 이미지는 사내에서만 공유된다.,INDEPENDENT_TEST,INDEPENDENT_TEST,test
+S0292,G054,업무,,이미지 보관 기간을 명시해야 한다.,원본 이미지는 사내에서만 공유한다. 이미지의 메타데이터는 외부 업체에 전달한다.,ADD,ADD_CONTENT,,보관 기간이 없다.,INDEPENDENT_TEST,INDEPENDENT_TEST,test
+S0293,G055,과제,최종 정확도가 90% 이상이어야 한다.,정확도 90% 이상과 Macro F1-score 0.80 이상을 모두 달성해야 한다.,최종 정확도는 91%이다. Macro F1-score는 0.77이다.,STRENGTHEN,MODIFY,최종 정확도는 91%이다. Macro F1-score는 0.77이다.,정확도는 충족하지만 F1-score가 부족하다.,INDEPENDENT_TEST,INDEPENDENT_TEST,test
+S0294,G055,과제,최종 정확도가 90% 이상이어야 한다.,최종 정확도가 85% 이상이면 된다.,최종 정확도는 91%이다. Macro F1-score는 0.77이다.,RELAX,KEEP,최종 정확도는 91%이다.,완화된 정확도 조건을 충족한다.,INDEPENDENT_TEST,INDEPENDENT_TEST,test
+S0295,G055,과제,최종 정확도가 90% 이상이어야 한다.,최종 정확도가 90% 이상이어야 한다.,최종 정확도는 91%이다. Macro F1-score는 0.77이다.,UNCHANGED,KEEP,최종 정확도는 91%이다.,정확도가 90% 이상이다.,INDEPENDENT_TEST,INDEPENDENT_TEST,test
+S0296,G055,과제,,평균 추론 시간을 기록해야 한다.,최종 정확도는 91%이다. Macro F1-score는 0.77이다.,ADD,ADD_CONTENT,,추론 시간 정보가 없다.,INDEPENDENT_TEST,INDEPENDENT_TEST,test
+S0297,G056,프로젝트,인증 재시도 횟수는 최대 2회로 제한한다.,인증 재시도는 한 번만 허용한다.,로그인 실패 시 인증 요청을 최대 3회 재시도한다.,STRENGTHEN,MODIFY,로그인 실패 시 인증 요청을 최대 3회 재시도한다.,재시도 횟수가 제한을 초과한다.,INDEPENDENT_TEST,INDEPENDENT_TEST,test
+S0298,G056,프로젝트,인증 재시도 횟수는 최대 2회로 제한한다.,인증 재시도는 최대 4회까지 허용한다.,로그인 실패 시 인증 요청을 최대 3회 재시도한다.,RELAX,KEEP,로그인 실패 시 인증 요청을 최대 3회 재시도한다.,완화된 제한을 충족한다.,INDEPENDENT_TEST,INDEPENDENT_TEST,test
+S0299,G056,프로젝트,인증 재시도 횟수는 최대 2회로 제한한다.,인증 재시도 횟수는 최대 2회로 제한한다.,로그인 실패 시 인증 요청을 최대 3회 재시도한다.,UNCHANGED,MODIFY,로그인 실패 시 인증 요청을 최대 3회 재시도한다.,기존 제한을 초과한다.,INDEPENDENT_TEST,INDEPENDENT_TEST,test
+S0300,G056,프로젝트,인증 재시도 횟수는 최대 2회로 제한한다.,,로그인 실패 시 인증 요청을 최대 3회 재시도한다.,DELETE,NOT_REQUIRED,,재시도 횟수에 관한 검수 조건이 삭제되었다.,INDEPENDENT_TEST,INDEPENDENT_TEST,test
+S0301,G057,업무,회의 결과와 담당자를 모두 기록해야 한다.,"회의 결과, 담당자, 실행 기한을 모두 기록해야 한다.",회의 결과 신규 서비스를 시범 운영하기로 결정하였다.,STRENGTHEN,MODIFY,회의 결과 신규 서비스를 시범 운영하기로 결정하였다.,담당자와 실행 기한이 없다.,INDEPENDENT_TEST,INDEPENDENT_TEST,test
+S0302,G057,업무,회의 결과와 담당자를 모두 기록해야 한다.,회의 결과 또는 담당자 중 하나를 기록해야 한다.,회의 결과 신규 서비스를 시범 운영하기로 결정하였다.,RELAX,KEEP,회의 결과 신규 서비스를 시범 운영하기로 결정하였다.,회의 결과가 작성되어 있다.,INDEPENDENT_TEST,INDEPENDENT_TEST,test
+S0303,G057,업무,,예상 운영 예산을 기록해야 한다.,회의 결과 신규 서비스를 시범 운영하기로 결정하였다.,ADD,ADD_CONTENT,,예산 관련 내용이 없다.,INDEPENDENT_TEST,INDEPENDENT_TEST,test
+S0304,G057,업무,회의 결과와 담당자를 모두 기록해야 한다.,,회의 결과 신규 서비스를 시범 운영하기로 결정하였다.,DELETE,NOT_REQUIRED,,회의 결과 및 담당자 기록 조건이 삭제되었다.,INDEPENDENT_TEST,INDEPENDENT_TEST,test
+S0305,G058,프로젝트,장애 발생 시 관리자에게 알림을 전송해야 한다.,장애 발생 시 관리자에게 알림을 전송하고 장애 로그도 저장해야 한다.,시스템 오류가 발생하면 운영 담당자에게 경고 메시지를 발송한다.,STRENGTHEN,MODIFY,시스템 오류가 발생하면 운영 담당자에게 경고 메시지를 발송한다.,관리자 알림은 있지만 로그 저장 설명이 없다.,INDEPENDENT_TEST,INDEPENDENT_TEST,test
+S0306,G058,프로젝트,장애 발생 시 관리자에게 알림을 전송해야 한다.,장애 발생 시 관리자 알림 또는 장애 로그 저장 중 하나를 수행해야 한다.,시스템 오류가 발생하면 운영 담당자에게 경고 메시지를 발송한다.,RELAX,KEEP,시스템 오류가 발생하면 운영 담당자에게 경고 메시지를 발송한다.,관리자 알림에 해당하는 기능이 있다.,INDEPENDENT_TEST,INDEPENDENT_TEST,test
+S0307,G058,프로젝트,장애 발생 시 관리자에게 알림을 전송해야 한다.,장애 발생 시 관리자에게 알림을 전송해야 한다.,시스템 오류가 발생하면 운영 담당자에게 경고 메시지를 발송한다.,UNCHANGED,KEEP,시스템 오류가 발생하면 운영 담당자에게 경고 메시지를 발송한다.,표현은 다르지만 동일한 의미이다.,INDEPENDENT_TEST,INDEPENDENT_TEST,test
+S0308,G058,프로젝트,,장애 발생 시 자동 재시도 기능을 제공해야 한다.,시스템 오류가 발생하면 운영 담당자에게 경고 메시지를 발송한다.,ADD,ADD_CONTENT,,자동 재시도 기능에 관한 내용이 없다.,INDEPENDENT_TEST,INDEPENDENT_TEST,test
+S0309,G059,업무,설문 응답률이 70% 이상이어야 한다.,설문 응답률이 70%를 초과해야 한다.,설문 응답률은 정확히 70%였다.,STRENGTHEN,MODIFY,설문 응답률은 정확히 70%였다.,정확히 70%는 70% 초과가 아니다.,INDEPENDENT_TEST,INDEPENDENT_TEST,test
+S0310,G059,업무,설문 응답률이 70% 이상이어야 한다.,설문 응답률이 60% 이상이면 된다.,설문 응답률은 정확히 70%였다.,RELAX,KEEP,설문 응답률은 정확히 70%였다.,완화된 기준을 충족한다.,INDEPENDENT_TEST,INDEPENDENT_TEST,test
+S0311,G059,업무,,전체 설문 참여자 수를 명시해야 한다.,설문 응답률은 정확히 70%였다.,ADD,ADD_CONTENT,,참여자 수가 기록되지 않았다.,INDEPENDENT_TEST,INDEPENDENT_TEST,test
+S0312,G059,업무,설문 응답률이 70% 이상이어야 한다.,,설문 응답률은 정확히 70%였다.,DELETE,NOT_REQUIRED,,설문 응답률 기준이 삭제되었다.,INDEPENDENT_TEST,INDEPENDENT_TEST,test
+S0313,G060,과제,외부 공개 자료에는 원문 링크를 첨부해야 한다.,외부 공개 자료에는 원문 링크와 링크 확인 날짜를 모두 첨부해야 한다.,외부 공개 자료에는 원문 링크를 첨부하였다. 내부 자료의 링크는 공개하지 않았다.,STRENGTHEN,MODIFY,외부 공개 자료에는 원문 링크를 첨부하였다.,원문 링크는 있지만 확인 날짜가 없다.,INDEPENDENT_TEST,INDEPENDENT_TEST,test
+S0314,G060,과제,외부 공개 자료에는 원문 링크를 첨부해야 한다.,외부 공개 자료는 원문 링크 또는 출처 문헌명 중 하나를 명시하면 된다.,외부 공개 자료에는 원문 링크를 첨부하였다. 내부 자료의 링크는 공개하지 않았다.,RELAX,KEEP,외부 공개 자료에는 원문 링크를 첨부하였다.,원문 링크를 첨부하였다.,INDEPENDENT_TEST,INDEPENDENT_TEST,test
+S0315,G060,과제,,외부 자료의 이용 라이선스를 명시해야 한다.,외부 공개 자료에는 원문 링크를 첨부하였다. 내부 자료의 링크는 공개하지 않았다.,ADD,ADD_CONTENT,,이용 라이선스에 관한 내용이 없다.,INDEPENDENT_TEST,INDEPENDENT_TEST,test
+S0316,G060,과제,외부 공개 자료에는 원문 링크를 첨부해야 한다.,,외부 공개 자료에는 원문 링크를 첨부하였다. 내부 자료의 링크는 공개하지 않았다.,DELETE,NOT_REQUIRED,,원문 링크 첨부 조건이 삭제되었다.,INDEPENDENT_TEST,INDEPENDENT_TEST,test

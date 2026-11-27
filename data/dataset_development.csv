@@ -1,0 +1,193 @@
+﻿sample_id,group_id,domain,old_requirement,new_requirement,submission,change_type,label,evidence,reason,source_type,data_family,split
+S0001,G001,과제,오류 사례를 10건 이상 분석할 것.,오류 사례를 15건 이상 분석할 것.,모델의 오류 사례를 총 10건 분석하였다.,STRENGTHEN,MODIFY,모델의 오류 사례를 총 10건 분석하였다.,현재 10건이므로 5건을 추가 분석해야 한다.,PILOT,PILOT,development
+S0002,G001,과제,오류 사례를 10건 이상 분석할 것.,오류 사례를 5건 이상 분석할 것.,모델의 오류 사례를 총 10건 분석하였다.,RELAX,KEEP,모델의 오류 사례를 총 10건 분석하였다.,완화된 최소 수량 조건을 충족한다.,PILOT,PILOT,development
+S0003,G001,과제,오류 사례를 10건 이상 분석할 것.,오류 사례를 10건 이상 분석할 것.,모델의 오류 사례를 총 10건 분석하였다.,UNCHANGED,KEEP,모델의 오류 사례를 총 10건 분석하였다.,기존 요구사항을 이미 충족한다.,PILOT,PILOT,development
+S0004,G002,프로젝트,,README에 실행 방법을 작성할 것.,Python으로 프로그램을 구현하였다. 실행 방법은 README에 작성하였다.,ADD,KEEP,실행 방법은 README에 작성하였다.,추가된 요구사항을 이미 충족한다.,PILOT,PILOT,development
+S0005,G002,프로젝트,,프로그램의 테스트 결과를 작성할 것.,Python으로 프로그램을 구현하였다. 실행 방법은 README에 작성하였다.,ADD,ADD_CONTENT,,테스트 결과가 제출물에 존재하지 않는다.,PILOT,PILOT,development
+S0006,G002,프로젝트,,Java로 프로그램을 구현할 것.,Python으로 프로그램을 구현하였다. 실행 방법은 README에 작성하였다.,ADD,MODIFY,Python으로 프로그램을 구현하였다.,기존 구현 언어가 새로운 조건과 다르다.,PILOT,PILOT,development
+S0007,G003,과제,발표 자료를 제출할 것.,,최종 보고서는 PDF 형식으로 작성하였다.,DELETE,NOT_REQUIRED,,발표 자료 제출 요구사항이 삭제되었다.,PILOT,PILOT,development
+S0008,G003,과제,PDF 형식으로 보고서를 제출할 것.,PDF 형식으로 보고서를 제출할 것.,최종 보고서는 PDF 형식으로 작성하였다.,UNCHANGED,KEEP,최종 보고서는 PDF 형식으로 작성하였다.,제출 형식 조건을 충족한다.,PILOT,PILOT,development
+S0009,G003,과제,참고문헌을 작성할 것.,참고문헌을 작성할 것.,최종 보고서는 PDF 형식으로 작성하였다.,UNCHANGED,ADD_CONTENT,,참고문헌 관련 내용이 존재하지 않는다.,PILOT,PILOT,development
+S0010,G004,업무,고객 문의에 48시간 이내로 응답할 것.,고객 문의에 24시간 이내로 응답할 것.,고객 문의에 최대 48시간 이내로 응답한다. 고객의 개인정보는 저장하지 않는다.,STRENGTHEN,MODIFY,고객 문의에 최대 48시간 이내로 응답한다.,기존 응답 시간 기준을 단축해야 한다.,PILOT,PILOT,development
+S0011,G004,업무,고객 문의에 48시간 이내로 응답할 것.,고객 문의에 72시간 이내로 응답할 것.,고객 문의에 최대 48시간 이내로 응답한다. 고객의 개인정보는 저장하지 않는다.,RELAX,KEEP,고객 문의에 최대 48시간 이내로 응답한다.,완화된 응답 시간 조건을 충족한다.,PILOT,PILOT,development
+S0012,G004,업무,,고객의 개인정보를 보관하지 않을 것.,고객 문의에 최대 48시간 이내로 응답한다. 고객의 개인정보는 저장하지 않는다.,ADD,KEEP,고객의 개인정보는 저장하지 않는다.,표현은 다르지만 의미상 요구사항을 충족한다.,PILOT,PILOT,development
+S0013,G005,과제,참고문헌 수 기준은 6건 이상이어야 한다.,참고문헌 수 기준은 8건 이상이어야 한다.,참고문헌 수: 8건.,STRENGTHEN,KEEP,참고문헌 수: 8건.,현재 수치 8건이 요구 기준 8건 이상을 충족한다.,RULE_GENERATED,MIN,development
+S0014,G005,과제,참고문헌 수 기준은 6건 이상이어야 한다.,참고문헌 수 기준은 4건 이상이어야 한다.,참고문헌 수: 8건.,RELAX,KEEP,참고문헌 수: 8건.,현재 수치 8건이 요구 기준 4건 이상을 충족한다.,RULE_GENERATED,MIN,development
+S0015,G005,과제,참고문헌 수 기준은 6건 이상이어야 한다.,참고문헌 수 기준은 6건 이상이어야 한다.,참고문헌 수: 8건.,UNCHANGED,KEEP,참고문헌 수: 8건.,현재 수치 8건이 요구 기준 6건 이상을 충족한다.,RULE_GENERATED,MIN,development
+S0016,G005,과제,,참고문헌 수 기준은 10건 이상이어야 한다.,참고문헌 수: 8건.,ADD,MODIFY,참고문헌 수: 8건.,현재 수치 8건이 요구 기준 10건 이상을 충족하지 못한다.,RULE_GENERATED,MIN,development
+S0017,G005,과제,,연구의 한계를 설명할 것.,참고문헌 수: 8건.,ADD,ADD_CONTENT,,새롭게 추가된 요구사항의 관련 내용이 존재하지 않는다.,RULE_GENERATED,MIN,development
+S0018,G005,과제,참고문헌 수 기준은 6건 이상이어야 한다.,,참고문헌 수: 8건.,DELETE,NOT_REQUIRED,,기존 요구사항이 삭제되었다.,RULE_GENERATED,MIN,development
+S0025,G007,과제,실험 데이터 수 기준은 140건 이상이어야 한다.,실험 데이터 수 기준은 160건 이상이어야 한다.,실험 데이터 수: 120건.,STRENGTHEN,MODIFY,실험 데이터 수: 120건.,현재 수치 120건이 요구 기준 160건 이상을 충족하지 못한다.,RULE_GENERATED,MIN,development
+S0026,G007,과제,실험 데이터 수 기준은 140건 이상이어야 한다.,실험 데이터 수 기준은 120건 이상이어야 한다.,실험 데이터 수: 120건.,RELAX,KEEP,실험 데이터 수: 120건.,현재 수치 120건이 요구 기준 120건 이상을 충족한다.,RULE_GENERATED,MIN,development
+S0027,G007,과제,실험 데이터 수 기준은 140건 이상이어야 한다.,실험 데이터 수 기준은 140건 이상이어야 한다.,실험 데이터 수: 120건.,UNCHANGED,MODIFY,실험 데이터 수: 120건.,현재 수치 120건이 요구 기준 140건 이상을 충족하지 못한다.,RULE_GENERATED,MIN,development
+S0028,G007,과제,,실험 데이터 수 기준은 140건 이상이어야 한다.,실험 데이터 수: 120건.,ADD,MODIFY,실험 데이터 수: 120건.,현재 수치 120건이 요구 기준 140건 이상을 충족하지 못한다.,RULE_GENERATED,MIN,development
+S0029,G007,과제,,수집 출처를 작성할 것.,실험 데이터 수: 120건.,ADD,ADD_CONTENT,,새롭게 추가된 요구사항의 관련 내용이 존재하지 않는다.,RULE_GENERATED,MIN,development
+S0030,G007,과제,실험 데이터 수 기준은 140건 이상이어야 한다.,,실험 데이터 수: 120건.,DELETE,NOT_REQUIRED,,기존 요구사항이 삭제되었다.,RULE_GENERATED,MIN,development
+S0031,G008,과제,모델 정확도 기준은 90% 이상이어야 한다.,모델 정확도 기준은 95% 이상이어야 한다.,모델 정확도: 80%.,STRENGTHEN,MODIFY,모델 정확도: 80%.,현재 수치 80%이 요구 기준 95% 이상을 충족하지 못한다.,RULE_GENERATED,MIN,development
+S0032,G008,과제,모델 정확도 기준은 90% 이상이어야 한다.,모델 정확도 기준은 85% 이상이어야 한다.,모델 정확도: 80%.,RELAX,MODIFY,모델 정확도: 80%.,현재 수치 80%이 요구 기준 85% 이상을 충족하지 못한다.,RULE_GENERATED,MIN,development
+S0033,G008,과제,모델 정확도 기준은 90% 이상이어야 한다.,모델 정확도 기준은 90% 이상이어야 한다.,모델 정확도: 80%.,UNCHANGED,MODIFY,모델 정확도: 80%.,현재 수치 80%이 요구 기준 90% 이상을 충족하지 못한다.,RULE_GENERATED,MIN,development
+S0034,G008,과제,,모델 정확도 기준은 75% 이상이어야 한다.,모델 정확도: 80%.,ADD,KEEP,모델 정확도: 80%.,현재 수치 80%이 요구 기준 75% 이상을 충족한다.,RULE_GENERATED,MIN,development
+S0035,G008,과제,,혼동 행렬을 포함할 것.,모델 정확도: 80%.,ADD,ADD_CONTENT,,새롭게 추가된 요구사항의 관련 내용이 존재하지 않는다.,RULE_GENERATED,MIN,development
+S0036,G008,과제,모델 정확도 기준은 90% 이상이어야 한다.,,모델 정확도: 80%.,DELETE,NOT_REQUIRED,,기존 요구사항이 삭제되었다.,RULE_GENERATED,MIN,development
+S0037,G009,과제,오류 분석 사례 수 기준은 10건 이상이어야 한다.,오류 분석 사례 수 기준은 15건 이상이어야 한다.,오류 분석 사례 수: 20건.,STRENGTHEN,KEEP,오류 분석 사례 수: 20건.,현재 수치 20건이 요구 기준 15건 이상을 충족한다.,RULE_GENERATED,MIN,development
+S0038,G009,과제,오류 분석 사례 수 기준은 10건 이상이어야 한다.,오류 분석 사례 수 기준은 5건 이상이어야 한다.,오류 분석 사례 수: 20건.,RELAX,KEEP,오류 분석 사례 수: 20건.,현재 수치 20건이 요구 기준 5건 이상을 충족한다.,RULE_GENERATED,MIN,development
+S0039,G009,과제,오류 분석 사례 수 기준은 10건 이상이어야 한다.,오류 분석 사례 수 기준은 10건 이상이어야 한다.,오류 분석 사례 수: 20건.,UNCHANGED,KEEP,오류 분석 사례 수: 20건.,현재 수치 20건이 요구 기준 10건 이상을 충족한다.,RULE_GENERATED,MIN,development
+S0040,G009,과제,,오류 분석 사례 수 기준은 25건 이상이어야 한다.,오류 분석 사례 수: 20건.,ADD,MODIFY,오류 분석 사례 수: 20건.,현재 수치 20건이 요구 기준 25건 이상을 충족하지 못한다.,RULE_GENERATED,MIN,development
+S0041,G009,과제,,오류 원인을 설명할 것.,오류 분석 사례 수: 20건.,ADD,ADD_CONTENT,,새롭게 추가된 요구사항의 관련 내용이 존재하지 않는다.,RULE_GENERATED,MIN,development
+S0042,G009,과제,오류 분석 사례 수 기준은 10건 이상이어야 한다.,,오류 분석 사례 수: 20건.,DELETE,NOT_REQUIRED,,기존 요구사항이 삭제되었다.,RULE_GENERATED,MIN,development
+S0049,G011,프로젝트,테스트 케이스 수 기준은 30개 이상이어야 한다.,테스트 케이스 수 기준은 35개 이상이어야 한다.,테스트 케이스 수: 30개.,STRENGTHEN,MODIFY,테스트 케이스 수: 30개.,현재 수치 30개이 요구 기준 35개 이상을 충족하지 못한다.,RULE_GENERATED,MIN,development
+S0050,G011,프로젝트,테스트 케이스 수 기준은 30개 이상이어야 한다.,테스트 케이스 수 기준은 25개 이상이어야 한다.,테스트 케이스 수: 30개.,RELAX,KEEP,테스트 케이스 수: 30개.,현재 수치 30개이 요구 기준 25개 이상을 충족한다.,RULE_GENERATED,MIN,development
+S0051,G011,프로젝트,테스트 케이스 수 기준은 30개 이상이어야 한다.,테스트 케이스 수 기준은 30개 이상이어야 한다.,테스트 케이스 수: 30개.,UNCHANGED,KEEP,테스트 케이스 수: 30개.,현재 수치 30개이 요구 기준 30개 이상을 충족한다.,RULE_GENERATED,MIN,development
+S0052,G011,프로젝트,,테스트 케이스 수 기준은 35개 이상이어야 한다.,테스트 케이스 수: 30개.,ADD,MODIFY,테스트 케이스 수: 30개.,현재 수치 30개이 요구 기준 35개 이상을 충족하지 못한다.,RULE_GENERATED,MIN,development
+S0053,G011,프로젝트,,실행 로그를 첨부할 것.,테스트 케이스 수: 30개.,ADD,ADD_CONTENT,,새롭게 추가된 요구사항의 관련 내용이 존재하지 않는다.,RULE_GENERATED,MIN,development
+S0054,G011,프로젝트,테스트 케이스 수 기준은 30개 이상이어야 한다.,,테스트 케이스 수: 30개.,DELETE,NOT_REQUIRED,,기존 요구사항이 삭제되었다.,RULE_GENERATED,MIN,development
+S0055,G012,프로젝트,지원 언어 수 기준은 5개 이상이어야 한다.,지원 언어 수 기준은 6개 이상이어야 한다.,지원 언어 수: 4개.,STRENGTHEN,MODIFY,지원 언어 수: 4개.,현재 수치 4개이 요구 기준 6개 이상을 충족하지 못한다.,RULE_GENERATED,MIN,development
+S0056,G012,프로젝트,지원 언어 수 기준은 5개 이상이어야 한다.,지원 언어 수 기준은 4개 이상이어야 한다.,지원 언어 수: 4개.,RELAX,KEEP,지원 언어 수: 4개.,현재 수치 4개이 요구 기준 4개 이상을 충족한다.,RULE_GENERATED,MIN,development
+S0057,G012,프로젝트,지원 언어 수 기준은 5개 이상이어야 한다.,지원 언어 수 기준은 5개 이상이어야 한다.,지원 언어 수: 4개.,UNCHANGED,MODIFY,지원 언어 수: 4개.,현재 수치 4개이 요구 기준 5개 이상을 충족하지 못한다.,RULE_GENERATED,MIN,development
+S0058,G012,프로젝트,,지원 언어 수 기준은 3개 이상이어야 한다.,지원 언어 수: 4개.,ADD,KEEP,지원 언어 수: 4개.,현재 수치 4개이 요구 기준 3개 이상을 충족한다.,RULE_GENERATED,MIN,development
+S0059,G012,프로젝트,,사용자 매뉴얼을 제공할 것.,지원 언어 수: 4개.,ADD,ADD_CONTENT,,새롭게 추가된 요구사항의 관련 내용이 존재하지 않는다.,RULE_GENERATED,MIN,development
+S0060,G012,프로젝트,지원 언어 수 기준은 5개 이상이어야 한다.,,지원 언어 수: 4개.,DELETE,NOT_REQUIRED,,기존 요구사항이 삭제되었다.,RULE_GENERATED,MIN,development
+S0067,G014,업무,교육 이수 시간 기준은 8시간 이상이어야 한다.,교육 이수 시간 기준은 10시간 이상이어야 한다.,교육 이수 시간: 12시간.,STRENGTHEN,KEEP,교육 이수 시간: 12시간.,현재 수치 12시간이 요구 기준 10시간 이상을 충족한다.,RULE_GENERATED,MIN,development
+S0068,G014,업무,교육 이수 시간 기준은 8시간 이상이어야 한다.,교육 이수 시간 기준은 6시간 이상이어야 한다.,교육 이수 시간: 12시간.,RELAX,KEEP,교육 이수 시간: 12시간.,현재 수치 12시간이 요구 기준 6시간 이상을 충족한다.,RULE_GENERATED,MIN,development
+S0069,G014,업무,교육 이수 시간 기준은 8시간 이상이어야 한다.,교육 이수 시간 기준은 8시간 이상이어야 한다.,교육 이수 시간: 12시간.,UNCHANGED,KEEP,교육 이수 시간: 12시간.,현재 수치 12시간이 요구 기준 8시간 이상을 충족한다.,RULE_GENERATED,MIN,development
+S0070,G014,업무,,교육 이수 시간 기준은 10시간 이상이어야 한다.,교육 이수 시간: 12시간.,ADD,KEEP,교육 이수 시간: 12시간.,현재 수치 12시간이 요구 기준 10시간 이상을 충족한다.,RULE_GENERATED,MIN,development
+S0071,G014,업무,,교육 일정을 명시할 것.,교육 이수 시간: 12시간.,ADD,ADD_CONTENT,,새롭게 추가된 요구사항의 관련 내용이 존재하지 않는다.,RULE_GENERATED,MIN,development
+S0072,G014,업무,교육 이수 시간 기준은 8시간 이상이어야 한다.,,교육 이수 시간: 12시간.,DELETE,NOT_REQUIRED,,기존 요구사항이 삭제되었다.,RULE_GENERATED,MIN,development
+S0073,G015,과제,발표 시간 기준은 12분 이하이어야 한다.,발표 시간 기준은 9분 이하이어야 한다.,발표 시간: 15분.,STRENGTHEN,MODIFY,발표 시간: 15분.,현재 수치 15분이 요구 기준 9분 이하를 충족하지 못한다.,RULE_GENERATED,MAX,development
+S0074,G015,과제,발표 시간 기준은 12분 이하이어야 한다.,발표 시간 기준은 15분 이하이어야 한다.,발표 시간: 15분.,RELAX,KEEP,발표 시간: 15분.,현재 수치 15분이 요구 기준 15분 이하를 충족한다.,RULE_GENERATED,MAX,development
+S0075,G015,과제,발표 시간 기준은 12분 이하이어야 한다.,발표 시간 기준은 12분 이하이어야 한다.,발표 시간: 15분.,UNCHANGED,MODIFY,발표 시간: 15분.,현재 수치 15분이 요구 기준 12분 이하를 충족하지 못한다.,RULE_GENERATED,MAX,development
+S0076,G015,과제,,발표 시간 기준은 18분 이하이어야 한다.,발표 시간: 15분.,ADD,KEEP,발표 시간: 15분.,현재 수치 15분이 요구 기준 18분 이하를 충족한다.,RULE_GENERATED,MAX,development
+S0077,G015,과제,,발표 자료를 포함할 것.,발표 시간: 15분.,ADD,ADD_CONTENT,,새롭게 추가된 요구사항의 관련 내용이 존재하지 않는다.,RULE_GENERATED,MAX,development
+S0078,G015,과제,발표 시간 기준은 12분 이하이어야 한다.,,발표 시간: 15분.,DELETE,NOT_REQUIRED,,기존 요구사항이 삭제되었다.,RULE_GENERATED,MAX,development
+S0085,G017,과제,보고서 파일 크기 기준은 25MB 이하이어야 한다.,보고서 파일 크기 기준은 20MB 이하이어야 한다.,보고서 파일 크기: 20MB.,STRENGTHEN,KEEP,보고서 파일 크기: 20MB.,현재 수치 20MB이 요구 기준 20MB 이하를 충족한다.,RULE_GENERATED,MAX,development
+S0086,G017,과제,보고서 파일 크기 기준은 25MB 이하이어야 한다.,보고서 파일 크기 기준은 30MB 이하이어야 한다.,보고서 파일 크기: 20MB.,RELAX,KEEP,보고서 파일 크기: 20MB.,현재 수치 20MB이 요구 기준 30MB 이하를 충족한다.,RULE_GENERATED,MAX,development
+S0087,G017,과제,보고서 파일 크기 기준은 25MB 이하이어야 한다.,보고서 파일 크기 기준은 25MB 이하이어야 한다.,보고서 파일 크기: 20MB.,UNCHANGED,KEEP,보고서 파일 크기: 20MB.,현재 수치 20MB이 요구 기준 25MB 이하를 충족한다.,RULE_GENERATED,MAX,development
+S0088,G017,과제,,보고서 파일 크기 기준은 25MB 이하이어야 한다.,보고서 파일 크기: 20MB.,ADD,KEEP,보고서 파일 크기: 20MB.,현재 수치 20MB이 요구 기준 25MB 이하를 충족한다.,RULE_GENERATED,MAX,development
+S0089,G017,과제,,참고문헌을 포함할 것.,보고서 파일 크기: 20MB.,ADD,ADD_CONTENT,,새롭게 추가된 요구사항의 관련 내용이 존재하지 않는다.,RULE_GENERATED,MAX,development
+S0090,G017,과제,보고서 파일 크기 기준은 25MB 이하이어야 한다.,,보고서 파일 크기: 20MB.,DELETE,NOT_REQUIRED,,기존 요구사항이 삭제되었다.,RULE_GENERATED,MAX,development
+S0091,G018,프로젝트,평균 응답 시간 기준은 700ms 이하이어야 한다.,평균 응답 시간 기준은 600ms 이하이어야 한다.,평균 응답 시간: 500ms.,STRENGTHEN,KEEP,평균 응답 시간: 500ms.,현재 수치 500ms이 요구 기준 600ms 이하를 충족한다.,RULE_GENERATED,MAX,development
+S0092,G018,프로젝트,평균 응답 시간 기준은 700ms 이하이어야 한다.,평균 응답 시간 기준은 800ms 이하이어야 한다.,평균 응답 시간: 500ms.,RELAX,KEEP,평균 응답 시간: 500ms.,현재 수치 500ms이 요구 기준 800ms 이하를 충족한다.,RULE_GENERATED,MAX,development
+S0093,G018,프로젝트,평균 응답 시간 기준은 700ms 이하이어야 한다.,평균 응답 시간 기준은 700ms 이하이어야 한다.,평균 응답 시간: 500ms.,UNCHANGED,KEEP,평균 응답 시간: 500ms.,현재 수치 500ms이 요구 기준 700ms 이하를 충족한다.,RULE_GENERATED,MAX,development
+S0094,G018,프로젝트,,평균 응답 시간 기준은 400ms 이하이어야 한다.,평균 응답 시간: 500ms.,ADD,MODIFY,평균 응답 시간: 500ms.,현재 수치 500ms이 요구 기준 400ms 이하를 충족하지 못한다.,RULE_GENERATED,MAX,development
+S0095,G018,프로젝트,,오류 로그를 기록할 것.,평균 응답 시간: 500ms.,ADD,ADD_CONTENT,,새롭게 추가된 요구사항의 관련 내용이 존재하지 않는다.,RULE_GENERATED,MAX,development
+S0096,G018,프로젝트,평균 응답 시간 기준은 700ms 이하이어야 한다.,,평균 응답 시간: 500ms.,DELETE,NOT_REQUIRED,,기존 요구사항이 삭제되었다.,RULE_GENERATED,MAX,development
+S0097,G019,프로젝트,메모리 사용량 기준은 600MB 이하이어야 한다.,메모리 사용량 기준은 500MB 이하이어야 한다.,메모리 사용량: 800MB.,STRENGTHEN,MODIFY,메모리 사용량: 800MB.,현재 수치 800MB이 요구 기준 500MB 이하를 충족하지 못한다.,RULE_GENERATED,MAX,development
+S0098,G019,프로젝트,메모리 사용량 기준은 600MB 이하이어야 한다.,메모리 사용량 기준은 700MB 이하이어야 한다.,메모리 사용량: 800MB.,RELAX,MODIFY,메모리 사용량: 800MB.,현재 수치 800MB이 요구 기준 700MB 이하를 충족하지 못한다.,RULE_GENERATED,MAX,development
+S0099,G019,프로젝트,메모리 사용량 기준은 600MB 이하이어야 한다.,메모리 사용량 기준은 600MB 이하이어야 한다.,메모리 사용량: 800MB.,UNCHANGED,MODIFY,메모리 사용량: 800MB.,현재 수치 800MB이 요구 기준 600MB 이하를 충족하지 못한다.,RULE_GENERATED,MAX,development
+S0100,G019,프로젝트,,메모리 사용량 기준은 900MB 이하이어야 한다.,메모리 사용량: 800MB.,ADD,KEEP,메모리 사용량: 800MB.,현재 수치 800MB이 요구 기준 900MB 이하를 충족한다.,RULE_GENERATED,MAX,development
+S0101,G019,프로젝트,,설치 안내서를 작성할 것.,메모리 사용량: 800MB.,ADD,ADD_CONTENT,,새롭게 추가된 요구사항의 관련 내용이 존재하지 않는다.,RULE_GENERATED,MAX,development
+S0102,G019,프로젝트,메모리 사용량 기준은 600MB 이하이어야 한다.,,메모리 사용량: 800MB.,DELETE,NOT_REQUIRED,,기존 요구사항이 삭제되었다.,RULE_GENERATED,MAX,development
+S0103,G020,프로젝트,CPU 사용률 기준은 50% 이하이어야 한다.,CPU 사용률 기준은 40% 이하이어야 한다.,CPU 사용률: 60%.,STRENGTHEN,MODIFY,CPU 사용률: 60%.,현재 수치 60%이 요구 기준 40% 이하를 충족하지 못한다.,RULE_GENERATED,MAX,development
+S0104,G020,프로젝트,CPU 사용률 기준은 50% 이하이어야 한다.,CPU 사용률 기준은 60% 이하이어야 한다.,CPU 사용률: 60%.,RELAX,KEEP,CPU 사용률: 60%.,현재 수치 60%이 요구 기준 60% 이하를 충족한다.,RULE_GENERATED,MAX,development
+S0105,G020,프로젝트,CPU 사용률 기준은 50% 이하이어야 한다.,CPU 사용률 기준은 50% 이하이어야 한다.,CPU 사용률: 60%.,UNCHANGED,MODIFY,CPU 사용률: 60%.,현재 수치 60%이 요구 기준 50% 이하를 충족하지 못한다.,RULE_GENERATED,MAX,development
+S0106,G020,프로젝트,,CPU 사용률 기준은 50% 이하이어야 한다.,CPU 사용률: 60%.,ADD,MODIFY,CPU 사용률: 60%.,현재 수치 60%이 요구 기준 50% 이하를 충족하지 못한다.,RULE_GENERATED,MAX,development
+S0107,G020,프로젝트,,사용자 인증 기능을 설명할 것.,CPU 사용률: 60%.,ADD,ADD_CONTENT,,새롭게 추가된 요구사항의 관련 내용이 존재하지 않는다.,RULE_GENERATED,MAX,development
+S0108,G020,프로젝트,CPU 사용률 기준은 50% 이하이어야 한다.,,CPU 사용률: 60%.,DELETE,NOT_REQUIRED,,기존 요구사항이 삭제되었다.,RULE_GENERATED,MAX,development
+S0109,G021,프로젝트,모델 파일 크기 기준은 400MB 이하이어야 한다.,모델 파일 크기 기준은 350MB 이하이어야 한다.,모델 파일 크기: 400MB.,STRENGTHEN,MODIFY,모델 파일 크기: 400MB.,현재 수치 400MB이 요구 기준 350MB 이하를 충족하지 못한다.,RULE_GENERATED,MAX,development
+S0110,G021,프로젝트,모델 파일 크기 기준은 400MB 이하이어야 한다.,모델 파일 크기 기준은 450MB 이하이어야 한다.,모델 파일 크기: 400MB.,RELAX,KEEP,모델 파일 크기: 400MB.,현재 수치 400MB이 요구 기준 450MB 이하를 충족한다.,RULE_GENERATED,MAX,development
+S0111,G021,프로젝트,모델 파일 크기 기준은 400MB 이하이어야 한다.,모델 파일 크기 기준은 400MB 이하이어야 한다.,모델 파일 크기: 400MB.,UNCHANGED,KEEP,모델 파일 크기: 400MB.,현재 수치 400MB이 요구 기준 400MB 이하를 충족한다.,RULE_GENERATED,MAX,development
+S0112,G021,프로젝트,,모델 파일 크기 기준은 450MB 이하이어야 한다.,모델 파일 크기: 400MB.,ADD,KEEP,모델 파일 크기: 400MB.,현재 수치 400MB이 요구 기준 450MB 이하를 충족한다.,RULE_GENERATED,MAX,development
+S0113,G021,프로젝트,,모델의 출처를 작성할 것.,모델 파일 크기: 400MB.,ADD,ADD_CONTENT,,새롭게 추가된 요구사항의 관련 내용이 존재하지 않는다.,RULE_GENERATED,MAX,development
+S0114,G021,프로젝트,모델 파일 크기 기준은 400MB 이하이어야 한다.,,모델 파일 크기: 400MB.,DELETE,NOT_REQUIRED,,기존 요구사항이 삭제되었다.,RULE_GENERATED,MAX,development
+S0115,G022,업무,고객 문의 응답 시간 기준은 28시간 이하이어야 한다.,고객 문의 응답 시간 기준은 24시간 이하이어야 한다.,고객 문의 응답 시간: 24시간.,STRENGTHEN,KEEP,고객 문의 응답 시간: 24시간.,현재 수치 24시간이 요구 기준 24시간 이하를 충족한다.,RULE_GENERATED,MAX,development
+S0116,G022,업무,고객 문의 응답 시간 기준은 28시간 이하이어야 한다.,고객 문의 응답 시간 기준은 32시간 이하이어야 한다.,고객 문의 응답 시간: 24시간.,RELAX,KEEP,고객 문의 응답 시간: 24시간.,현재 수치 24시간이 요구 기준 32시간 이하를 충족한다.,RULE_GENERATED,MAX,development
+S0117,G022,업무,고객 문의 응답 시간 기준은 28시간 이하이어야 한다.,고객 문의 응답 시간 기준은 28시간 이하이어야 한다.,고객 문의 응답 시간: 24시간.,UNCHANGED,KEEP,고객 문의 응답 시간: 24시간.,현재 수치 24시간이 요구 기준 28시간 이하를 충족한다.,RULE_GENERATED,MAX,development
+S0118,G022,업무,,고객 문의 응답 시간 기준은 20시간 이하이어야 한다.,고객 문의 응답 시간: 24시간.,ADD,MODIFY,고객 문의 응답 시간: 24시간.,현재 수치 24시간이 요구 기준 20시간 이하를 충족하지 못한다.,RULE_GENERATED,MAX,development
+S0119,G022,업무,,담당 부서를 명시할 것.,고객 문의 응답 시간: 24시간.,ADD,ADD_CONTENT,,새롭게 추가된 요구사항의 관련 내용이 존재하지 않는다.,RULE_GENERATED,MAX,development
+S0120,G022,업무,고객 문의 응답 시간 기준은 28시간 이하이어야 한다.,,고객 문의 응답 시간: 24시간.,DELETE,NOT_REQUIRED,,기존 요구사항이 삭제되었다.,RULE_GENERATED,MAX,development
+S0127,G024,업무,문서 보관 기간 기준은 20일 이하이어야 한다.,문서 보관 기간 기준은 15일 이하이어야 한다.,문서 보관 기간: 30일.,STRENGTHEN,MODIFY,문서 보관 기간: 30일.,현재 수치 30일이 요구 기준 15일 이하를 충족하지 못한다.,RULE_GENERATED,MAX,development
+S0128,G024,업무,문서 보관 기간 기준은 20일 이하이어야 한다.,문서 보관 기간 기준은 25일 이하이어야 한다.,문서 보관 기간: 30일.,RELAX,MODIFY,문서 보관 기간: 30일.,현재 수치 30일이 요구 기준 25일 이하를 충족하지 못한다.,RULE_GENERATED,MAX,development
+S0129,G024,업무,문서 보관 기간 기준은 20일 이하이어야 한다.,문서 보관 기간 기준은 20일 이하이어야 한다.,문서 보관 기간: 30일.,UNCHANGED,MODIFY,문서 보관 기간: 30일.,현재 수치 30일이 요구 기준 20일 이하를 충족하지 못한다.,RULE_GENERATED,MAX,development
+S0130,G024,업무,,문서 보관 기간 기준은 25일 이하이어야 한다.,문서 보관 기간: 30일.,ADD,MODIFY,문서 보관 기간: 30일.,현재 수치 30일이 요구 기준 25일 이하를 충족하지 못한다.,RULE_GENERATED,MAX,development
+S0131,G024,업무,,폐기 절차를 설명할 것.,문서 보관 기간: 30일.,ADD,ADD_CONTENT,,새롭게 추가된 요구사항의 관련 내용이 존재하지 않는다.,RULE_GENERATED,MAX,development
+S0132,G024,업무,문서 보관 기간 기준은 20일 이하이어야 한다.,,문서 보관 기간: 30일.,DELETE,NOT_REQUIRED,,기존 요구사항이 삭제되었다.,RULE_GENERATED,MAX,development
+S0139,G026,과제,연구 목적 항목을 포함할 것.,연구 목적 및 연구 한계 항목을 모두 포함할 것.,짧은 문장에서 성능이 저하되는 한계가 있다.,STRENGTHEN,MODIFY,짧은 문장에서 성능이 저하되는 한계가 있다.,복합 조건 중 일부만 충족한다.,RULE_GENERATED,SEMANTIC,development
+S0140,G026,과제,연구 목적 항목을 포함할 것.,연구 목적 또는 연구 한계 중 하나 이상을 포함할 것.,짧은 문장에서 성능이 저하되는 한계가 있다.,RELAX,KEEP,짧은 문장에서 성능이 저하되는 한계가 있다.,선택 조건의 충족 여부를 판단하였다.,RULE_GENERATED,SEMANTIC,development
+S0141,G026,과제,연구 목적 항목을 포함할 것.,연구 목적 항목을 포함할 것.,짧은 문장에서 성능이 저하되는 한계가 있다.,UNCHANGED,ADD_CONTENT,,기존 단일 조건의 충족 여부를 판단하였다.,RULE_GENERATED,SEMANTIC,development
+S0142,G026,과제,,연구 한계 항목을 포함할 것.,짧은 문장에서 성능이 저하되는 한계가 있다.,ADD,KEEP,짧은 문장에서 성능이 저하되는 한계가 있다.,추가된 조건의 관련 내용 존재 여부를 판단하였다.,RULE_GENERATED,SEMANTIC,development
+S0143,G026,과제,,선행연구 비교표를 포함할 것.,짧은 문장에서 성능이 저하되는 한계가 있다.,ADD,ADD_CONTENT,,새로운 요구사항의 관련 내용이 누락되었다.,RULE_GENERATED,SEMANTIC,development
+S0144,G026,과제,연구 목적 항목을 포함할 것.,,짧은 문장에서 성능이 저하되는 한계가 있다.,DELETE,NOT_REQUIRED,,기존 요구사항이 삭제되었다.,RULE_GENERATED,SEMANTIC,development
+S0145,G027,과제,데이터 출처 항목을 포함할 것.,데이터 출처 및 데이터 규모 항목을 모두 포함할 것.,"데이터는 공개 뉴스 자료에서 수집하였다. 전체 데이터는 1,200건이다.",STRENGTHEN,KEEP,"데이터는 공개 뉴스 자료에서 수집하였다. 전체 데이터는 1,200건이다.",두 조건을 모두 충족한다.,RULE_GENERATED,SEMANTIC,development
+S0146,G027,과제,데이터 출처 항목을 포함할 것.,데이터 출처 또는 데이터 규모 중 하나 이상을 포함할 것.,"데이터는 공개 뉴스 자료에서 수집하였다. 전체 데이터는 1,200건이다.",RELAX,KEEP,데이터는 공개 뉴스 자료에서 수집하였다.,선택 조건의 충족 여부를 판단하였다.,RULE_GENERATED,SEMANTIC,development
+S0147,G027,과제,데이터 출처 항목을 포함할 것.,데이터 출처 항목을 포함할 것.,"데이터는 공개 뉴스 자료에서 수집하였다. 전체 데이터는 1,200건이다.",UNCHANGED,KEEP,데이터는 공개 뉴스 자료에서 수집하였다.,기존 단일 조건의 충족 여부를 판단하였다.,RULE_GENERATED,SEMANTIC,development
+S0148,G027,과제,,데이터 규모 항목을 포함할 것.,"데이터는 공개 뉴스 자료에서 수집하였다. 전체 데이터는 1,200건이다.",ADD,KEEP,"전체 데이터는 1,200건이다.",추가된 조건의 관련 내용 존재 여부를 판단하였다.,RULE_GENERATED,SEMANTIC,development
+S0149,G027,과제,,데이터 분포 그래프를 포함할 것.,"데이터는 공개 뉴스 자료에서 수집하였다. 전체 데이터는 1,200건이다.",ADD,ADD_CONTENT,,새로운 요구사항의 관련 내용이 누락되었다.,RULE_GENERATED,SEMANTIC,development
+S0150,G027,과제,데이터 출처 항목을 포함할 것.,,"데이터는 공개 뉴스 자료에서 수집하였다. 전체 데이터는 1,200건이다.",DELETE,NOT_REQUIRED,,기존 요구사항이 삭제되었다.,RULE_GENERATED,SEMANTIC,development
+S0151,G028,과제,성능 결과표 항목을 포함할 것.,성능 결과표 및 오류 분석 항목을 모두 포함할 것.,해당 문서의 세부 내용은 추후 작성할 예정이다.,STRENGTHEN,ADD_CONTENT,,두 조건 모두 관련 내용이 누락되었다.,RULE_GENERATED,SEMANTIC,development
+S0152,G028,과제,성능 결과표 항목을 포함할 것.,성능 결과표 또는 오류 분석 중 하나 이상을 포함할 것.,해당 문서의 세부 내용은 추후 작성할 예정이다.,RELAX,ADD_CONTENT,,선택 조건의 충족 여부를 판단하였다.,RULE_GENERATED,SEMANTIC,development
+S0153,G028,과제,성능 결과표 항목을 포함할 것.,성능 결과표 항목을 포함할 것.,해당 문서의 세부 내용은 추후 작성할 예정이다.,UNCHANGED,ADD_CONTENT,,기존 단일 조건의 충족 여부를 판단하였다.,RULE_GENERATED,SEMANTIC,development
+S0154,G028,과제,,오류 분석 항목을 포함할 것.,해당 문서의 세부 내용은 추후 작성할 예정이다.,ADD,ADD_CONTENT,,추가된 조건의 관련 내용 존재 여부를 판단하였다.,RULE_GENERATED,SEMANTIC,development
+S0155,G028,과제,,사용자 평가 결과를 포함할 것.,해당 문서의 세부 내용은 추후 작성할 예정이다.,ADD,ADD_CONTENT,,새로운 요구사항의 관련 내용이 누락되었다.,RULE_GENERATED,SEMANTIC,development
+S0156,G028,과제,성능 결과표 항목을 포함할 것.,,해당 문서의 세부 내용은 추후 작성할 예정이다.,DELETE,NOT_REQUIRED,,기존 요구사항이 삭제되었다.,RULE_GENERATED,SEMANTIC,development
+S0157,G029,과제,국문 초록 항목을 포함할 것.,국문 초록 및 영문 초록 항목을 모두 포함할 것.,본 연구에서는 자연어처리 모델을 비교하였다.,STRENGTHEN,MODIFY,본 연구에서는 자연어처리 모델을 비교하였다.,복합 조건 중 일부만 충족한다.,RULE_GENERATED,SEMANTIC,development
+S0158,G029,과제,국문 초록 항목을 포함할 것.,국문 초록 또는 영문 초록 중 하나 이상을 포함할 것.,본 연구에서는 자연어처리 모델을 비교하였다.,RELAX,KEEP,본 연구에서는 자연어처리 모델을 비교하였다.,선택 조건의 충족 여부를 판단하였다.,RULE_GENERATED,SEMANTIC,development
+S0159,G029,과제,국문 초록 항목을 포함할 것.,국문 초록 항목을 포함할 것.,본 연구에서는 자연어처리 모델을 비교하였다.,UNCHANGED,KEEP,본 연구에서는 자연어처리 모델을 비교하였다.,기존 단일 조건의 충족 여부를 판단하였다.,RULE_GENERATED,SEMANTIC,development
+S0160,G029,과제,,영문 초록 항목을 포함할 것.,본 연구에서는 자연어처리 모델을 비교하였다.,ADD,ADD_CONTENT,,추가된 조건의 관련 내용 존재 여부를 판단하였다.,RULE_GENERATED,SEMANTIC,development
+S0161,G029,과제,,핵심어 목록을 포함할 것.,본 연구에서는 자연어처리 모델을 비교하였다.,ADD,ADD_CONTENT,,새로운 요구사항의 관련 내용이 누락되었다.,RULE_GENERATED,SEMANTIC,development
+S0162,G029,과제,국문 초록 항목을 포함할 것.,,본 연구에서는 자연어처리 모델을 비교하였다.,DELETE,NOT_REQUIRED,,기존 요구사항이 삭제되었다.,RULE_GENERATED,SEMANTIC,development
+S0163,G030,과제,경제적 효과 항목을 포함할 것.,경제적 효과 및 사회적 효과 항목을 모두 포함할 것.,정보 접근성을 높일 수 있다.,STRENGTHEN,MODIFY,정보 접근성을 높일 수 있다.,복합 조건 중 일부만 충족한다.,RULE_GENERATED,SEMANTIC,development
+S0164,G030,과제,경제적 효과 항목을 포함할 것.,경제적 효과 또는 사회적 효과 중 하나 이상을 포함할 것.,정보 접근성을 높일 수 있다.,RELAX,KEEP,정보 접근성을 높일 수 있다.,선택 조건의 충족 여부를 판단하였다.,RULE_GENERATED,SEMANTIC,development
+S0165,G030,과제,경제적 효과 항목을 포함할 것.,경제적 효과 항목을 포함할 것.,정보 접근성을 높일 수 있다.,UNCHANGED,ADD_CONTENT,,기존 단일 조건의 충족 여부를 판단하였다.,RULE_GENERATED,SEMANTIC,development
+S0166,G030,과제,,사회적 효과 항목을 포함할 것.,정보 접근성을 높일 수 있다.,ADD,KEEP,정보 접근성을 높일 수 있다.,추가된 조건의 관련 내용 존재 여부를 판단하였다.,RULE_GENERATED,SEMANTIC,development
+S0167,G030,과제,,환경적 효과를 분석할 것.,정보 접근성을 높일 수 있다.,ADD,ADD_CONTENT,,새로운 요구사항의 관련 내용이 누락되었다.,RULE_GENERATED,SEMANTIC,development
+S0168,G030,과제,경제적 효과 항목을 포함할 것.,,정보 접근성을 높일 수 있다.,DELETE,NOT_REQUIRED,,기존 요구사항이 삭제되었다.,RULE_GENERATED,SEMANTIC,development
+S0175,G032,프로젝트,로그인 기능 항목을 포함할 것.,로그인 기능 및 로그아웃 기능 항목을 모두 포함할 것.,해당 문서의 세부 내용은 추후 작성할 예정이다.,STRENGTHEN,ADD_CONTENT,,두 조건 모두 관련 내용이 누락되었다.,RULE_GENERATED,SEMANTIC,development
+S0176,G032,프로젝트,로그인 기능 항목을 포함할 것.,로그인 기능 또는 로그아웃 기능 중 하나 이상을 포함할 것.,해당 문서의 세부 내용은 추후 작성할 예정이다.,RELAX,ADD_CONTENT,,선택 조건의 충족 여부를 판단하였다.,RULE_GENERATED,SEMANTIC,development
+S0177,G032,프로젝트,로그인 기능 항목을 포함할 것.,로그인 기능 항목을 포함할 것.,해당 문서의 세부 내용은 추후 작성할 예정이다.,UNCHANGED,ADD_CONTENT,,기존 단일 조건의 충족 여부를 판단하였다.,RULE_GENERATED,SEMANTIC,development
+S0178,G032,프로젝트,,로그아웃 기능 항목을 포함할 것.,해당 문서의 세부 내용은 추후 작성할 예정이다.,ADD,ADD_CONTENT,,추가된 조건의 관련 내용 존재 여부를 판단하였다.,RULE_GENERATED,SEMANTIC,development
+S0179,G032,프로젝트,,비밀번호 재설정 기능을 설명할 것.,해당 문서의 세부 내용은 추후 작성할 예정이다.,ADD,ADD_CONTENT,,새로운 요구사항의 관련 내용이 누락되었다.,RULE_GENERATED,SEMANTIC,development
+S0180,G032,프로젝트,로그인 기능 항목을 포함할 것.,,해당 문서의 세부 내용은 추후 작성할 예정이다.,DELETE,NOT_REQUIRED,,기존 요구사항이 삭제되었다.,RULE_GENERATED,SEMANTIC,development
+S0181,G033,프로젝트,설치 방법 항목을 포함할 것.,설치 방법 및 실행 방법 항목을 모두 포함할 것.,pip install 명령으로 패키지를 설치한다.,STRENGTHEN,MODIFY,pip install 명령으로 패키지를 설치한다.,복합 조건 중 일부만 충족한다.,RULE_GENERATED,SEMANTIC,development
+S0182,G033,프로젝트,설치 방법 항목을 포함할 것.,설치 방법 또는 실행 방법 중 하나 이상을 포함할 것.,pip install 명령으로 패키지를 설치한다.,RELAX,KEEP,pip install 명령으로 패키지를 설치한다.,선택 조건의 충족 여부를 판단하였다.,RULE_GENERATED,SEMANTIC,development
+S0183,G033,프로젝트,설치 방법 항목을 포함할 것.,설치 방법 항목을 포함할 것.,pip install 명령으로 패키지를 설치한다.,UNCHANGED,KEEP,pip install 명령으로 패키지를 설치한다.,기존 단일 조건의 충족 여부를 판단하였다.,RULE_GENERATED,SEMANTIC,development
+S0184,G033,프로젝트,,실행 방법 항목을 포함할 것.,pip install 명령으로 패키지를 설치한다.,ADD,ADD_CONTENT,,추가된 조건의 관련 내용 존재 여부를 판단하였다.,RULE_GENERATED,SEMANTIC,development
+S0185,G033,프로젝트,,삭제 방법을 작성할 것.,pip install 명령으로 패키지를 설치한다.,ADD,ADD_CONTENT,,새로운 요구사항의 관련 내용이 누락되었다.,RULE_GENERATED,SEMANTIC,development
+S0186,G033,프로젝트,설치 방법 항목을 포함할 것.,,pip install 명령으로 패키지를 설치한다.,DELETE,NOT_REQUIRED,,기존 요구사항이 삭제되었다.,RULE_GENERATED,SEMANTIC,development
+S0187,G034,프로젝트,키보드 입력 분석 항목을 포함할 것.,키보드 입력 분석 및 마우스 입력 분석 항목을 모두 포함할 것.,마우스 이동 속도와 클릭 간격을 분석한다.,STRENGTHEN,MODIFY,마우스 이동 속도와 클릭 간격을 분석한다.,복합 조건 중 일부만 충족한다.,RULE_GENERATED,SEMANTIC,development
+S0188,G034,프로젝트,키보드 입력 분석 항목을 포함할 것.,키보드 입력 분석 또는 마우스 입력 분석 중 하나 이상을 포함할 것.,마우스 이동 속도와 클릭 간격을 분석한다.,RELAX,KEEP,마우스 이동 속도와 클릭 간격을 분석한다.,선택 조건의 충족 여부를 판단하였다.,RULE_GENERATED,SEMANTIC,development
+S0189,G034,프로젝트,키보드 입력 분석 항목을 포함할 것.,키보드 입력 분석 항목을 포함할 것.,마우스 이동 속도와 클릭 간격을 분석한다.,UNCHANGED,ADD_CONTENT,,기존 단일 조건의 충족 여부를 판단하였다.,RULE_GENERATED,SEMANTIC,development
+S0190,G034,프로젝트,,마우스 입력 분석 항목을 포함할 것.,마우스 이동 속도와 클릭 간격을 분석한다.,ADD,KEEP,마우스 이동 속도와 클릭 간격을 분석한다.,추가된 조건의 관련 내용 존재 여부를 판단하였다.,RULE_GENERATED,SEMANTIC,development
+S0191,G034,프로젝트,,터치 입력 분석 기능을 포함할 것.,마우스 이동 속도와 클릭 간격을 분석한다.,ADD,ADD_CONTENT,,새로운 요구사항의 관련 내용이 누락되었다.,RULE_GENERATED,SEMANTIC,development
+S0192,G034,프로젝트,키보드 입력 분석 항목을 포함할 것.,,마우스 이동 속도와 클릭 간격을 분석한다.,DELETE,NOT_REQUIRED,,기존 요구사항이 삭제되었다.,RULE_GENERATED,SEMANTIC,development
+S0193,G035,프로젝트,데이터 백업 항목을 포함할 것.,데이터 백업 및 데이터 복구 항목을 모두 포함할 것.,데이터베이스를 매일 별도 파일로 복사한다. 백업 파일에서 원본 데이터를 복원한다.,STRENGTHEN,KEEP,데이터베이스를 매일 별도 파일로 복사한다. 백업 파일에서 원본 데이터를 복원한다.,두 조건을 모두 충족한다.,RULE_GENERATED,SEMANTIC,development
+S0194,G035,프로젝트,데이터 백업 항목을 포함할 것.,데이터 백업 또는 데이터 복구 중 하나 이상을 포함할 것.,데이터베이스를 매일 별도 파일로 복사한다. 백업 파일에서 원본 데이터를 복원한다.,RELAX,KEEP,데이터베이스를 매일 별도 파일로 복사한다.,선택 조건의 충족 여부를 판단하였다.,RULE_GENERATED,SEMANTIC,development
+S0195,G035,프로젝트,데이터 백업 항목을 포함할 것.,데이터 백업 항목을 포함할 것.,데이터베이스를 매일 별도 파일로 복사한다. 백업 파일에서 원본 데이터를 복원한다.,UNCHANGED,KEEP,데이터베이스를 매일 별도 파일로 복사한다.,기존 단일 조건의 충족 여부를 판단하였다.,RULE_GENERATED,SEMANTIC,development
+S0196,G035,프로젝트,,데이터 복구 항목을 포함할 것.,데이터베이스를 매일 별도 파일로 복사한다. 백업 파일에서 원본 데이터를 복원한다.,ADD,KEEP,백업 파일에서 원본 데이터를 복원한다.,추가된 조건의 관련 내용 존재 여부를 판단하였다.,RULE_GENERATED,SEMANTIC,development
+S0197,G035,프로젝트,,백업 파일의 암호화 방법을 설명할 것.,데이터베이스를 매일 별도 파일로 복사한다. 백업 파일에서 원본 데이터를 복원한다.,ADD,ADD_CONTENT,,새로운 요구사항의 관련 내용이 누락되었다.,RULE_GENERATED,SEMANTIC,development
+S0198,G035,프로젝트,데이터 백업 항목을 포함할 것.,,데이터베이스를 매일 별도 파일로 복사한다. 백업 파일에서 원본 데이터를 복원한다.,DELETE,NOT_REQUIRED,,기존 요구사항이 삭제되었다.,RULE_GENERATED,SEMANTIC,development
+S0199,G036,프로젝트,입력값 검증 항목을 포함할 것.,입력값 검증 및 예외 처리 항목을 모두 포함할 것.,해당 문서의 세부 내용은 추후 작성할 예정이다.,STRENGTHEN,ADD_CONTENT,,두 조건 모두 관련 내용이 누락되었다.,RULE_GENERATED,SEMANTIC,development
+S0200,G036,프로젝트,입력값 검증 항목을 포함할 것.,입력값 검증 또는 예외 처리 중 하나 이상을 포함할 것.,해당 문서의 세부 내용은 추후 작성할 예정이다.,RELAX,ADD_CONTENT,,선택 조건의 충족 여부를 판단하였다.,RULE_GENERATED,SEMANTIC,development
+S0201,G036,프로젝트,입력값 검증 항목을 포함할 것.,입력값 검증 항목을 포함할 것.,해당 문서의 세부 내용은 추후 작성할 예정이다.,UNCHANGED,ADD_CONTENT,,기존 단일 조건의 충족 여부를 판단하였다.,RULE_GENERATED,SEMANTIC,development
+S0202,G036,프로젝트,,예외 처리 항목을 포함할 것.,해당 문서의 세부 내용은 추후 작성할 예정이다.,ADD,ADD_CONTENT,,추가된 조건의 관련 내용 존재 여부를 판단하였다.,RULE_GENERATED,SEMANTIC,development
+S0203,G036,프로젝트,,자동 테스트 결과를 포함할 것.,해당 문서의 세부 내용은 추후 작성할 예정이다.,ADD,ADD_CONTENT,,새로운 요구사항의 관련 내용이 누락되었다.,RULE_GENERATED,SEMANTIC,development
+S0204,G036,프로젝트,입력값 검증 항목을 포함할 것.,,해당 문서의 세부 내용은 추후 작성할 예정이다.,DELETE,NOT_REQUIRED,,기존 요구사항이 삭제되었다.,RULE_GENERATED,SEMANTIC,development
+S0211,G038,프로젝트,웹 인터페이스 항목을 포함할 것.,웹 인터페이스 및 모바일 인터페이스 항목을 모두 포함할 것.,스마트폰 전용 화면을 제공한다.,STRENGTHEN,MODIFY,스마트폰 전용 화면을 제공한다.,복합 조건 중 일부만 충족한다.,RULE_GENERATED,SEMANTIC,development
+S0212,G038,프로젝트,웹 인터페이스 항목을 포함할 것.,웹 인터페이스 또는 모바일 인터페이스 중 하나 이상을 포함할 것.,스마트폰 전용 화면을 제공한다.,RELAX,KEEP,스마트폰 전용 화면을 제공한다.,선택 조건의 충족 여부를 판단하였다.,RULE_GENERATED,SEMANTIC,development
+S0213,G038,프로젝트,웹 인터페이스 항목을 포함할 것.,웹 인터페이스 항목을 포함할 것.,스마트폰 전용 화면을 제공한다.,UNCHANGED,ADD_CONTENT,,기존 단일 조건의 충족 여부를 판단하였다.,RULE_GENERATED,SEMANTIC,development
+S0214,G038,프로젝트,,모바일 인터페이스 항목을 포함할 것.,스마트폰 전용 화면을 제공한다.,ADD,KEEP,스마트폰 전용 화면을 제공한다.,추가된 조건의 관련 내용 존재 여부를 판단하였다.,RULE_GENERATED,SEMANTIC,development
+S0215,G038,프로젝트,,음성 입력 기능을 포함할 것.,스마트폰 전용 화면을 제공한다.,ADD,ADD_CONTENT,,새로운 요구사항의 관련 내용이 누락되었다.,RULE_GENERATED,SEMANTIC,development
+S0216,G038,프로젝트,웹 인터페이스 항목을 포함할 것.,,스마트폰 전용 화면을 제공한다.,DELETE,NOT_REQUIRED,,기존 요구사항이 삭제되었다.,RULE_GENERATED,SEMANTIC,development
+S0223,G040,업무,회의 목적 항목을 포함할 것.,회의 목적 및 회의 결과 항목을 모두 포함할 것.,해당 문서의 세부 내용은 추후 작성할 예정이다.,STRENGTHEN,ADD_CONTENT,,두 조건 모두 관련 내용이 누락되었다.,RULE_GENERATED,SEMANTIC,development
+S0224,G040,업무,회의 목적 항목을 포함할 것.,회의 목적 또는 회의 결과 중 하나 이상을 포함할 것.,해당 문서의 세부 내용은 추후 작성할 예정이다.,RELAX,ADD_CONTENT,,선택 조건의 충족 여부를 판단하였다.,RULE_GENERATED,SEMANTIC,development
+S0225,G040,업무,회의 목적 항목을 포함할 것.,회의 목적 항목을 포함할 것.,해당 문서의 세부 내용은 추후 작성할 예정이다.,UNCHANGED,ADD_CONTENT,,기존 단일 조건의 충족 여부를 판단하였다.,RULE_GENERATED,SEMANTIC,development
+S0226,G040,업무,,회의 결과 항목을 포함할 것.,해당 문서의 세부 내용은 추후 작성할 예정이다.,ADD,ADD_CONTENT,,추가된 조건의 관련 내용 존재 여부를 판단하였다.,RULE_GENERATED,SEMANTIC,development
+S0227,G040,업무,,참석자 명단을 포함할 것.,해당 문서의 세부 내용은 추후 작성할 예정이다.,ADD,ADD_CONTENT,,새로운 요구사항의 관련 내용이 누락되었다.,RULE_GENERATED,SEMANTIC,development
+S0228,G040,업무,회의 목적 항목을 포함할 것.,,해당 문서의 세부 내용은 추후 작성할 예정이다.,DELETE,NOT_REQUIRED,,기존 요구사항이 삭제되었다.,RULE_GENERATED,SEMANTIC,development
+S0229,G041,업무,고객 만족도 항목을 포함할 것.,고객 만족도 및 고객 불만 사항 항목을 모두 포함할 것.,고객 만족도는 평균 4.2점이다.,STRENGTHEN,MODIFY,고객 만족도는 평균 4.2점이다.,복합 조건 중 일부만 충족한다.,RULE_GENERATED,SEMANTIC,development
+S0230,G041,업무,고객 만족도 항목을 포함할 것.,고객 만족도 또는 고객 불만 사항 중 하나 이상을 포함할 것.,고객 만족도는 평균 4.2점이다.,RELAX,KEEP,고객 만족도는 평균 4.2점이다.,선택 조건의 충족 여부를 판단하였다.,RULE_GENERATED,SEMANTIC,development
+S0231,G041,업무,고객 만족도 항목을 포함할 것.,고객 만족도 항목을 포함할 것.,고객 만족도는 평균 4.2점이다.,UNCHANGED,KEEP,고객 만족도는 평균 4.2점이다.,기존 단일 조건의 충족 여부를 판단하였다.,RULE_GENERATED,SEMANTIC,development
+S0232,G041,업무,,고객 불만 사항 항목을 포함할 것.,고객 만족도는 평균 4.2점이다.,ADD,ADD_CONTENT,,추가된 조건의 관련 내용 존재 여부를 판단하였다.,RULE_GENERATED,SEMANTIC,development
+S0233,G041,업무,,고객 유지율을 분석할 것.,고객 만족도는 평균 4.2점이다.,ADD,ADD_CONTENT,,새로운 요구사항의 관련 내용이 누락되었다.,RULE_GENERATED,SEMANTIC,development
+S0234,G041,업무,고객 만족도 항목을 포함할 것.,,고객 만족도는 평균 4.2점이다.,DELETE,NOT_REQUIRED,,기존 요구사항이 삭제되었다.,RULE_GENERATED,SEMANTIC,development
+S0241,G043,업무,위험 요인 항목을 포함할 것.,위험 요인 및 대응 방안 항목을 모두 포함할 것.,서버 장애로 서비스가 중단될 위험이 있다. 장애 발생 시 예비 서버로 전환한다.,STRENGTHEN,KEEP,서버 장애로 서비스가 중단될 위험이 있다. 장애 발생 시 예비 서버로 전환한다.,두 조건을 모두 충족한다.,RULE_GENERATED,SEMANTIC,development
+S0242,G043,업무,위험 요인 항목을 포함할 것.,위험 요인 또는 대응 방안 중 하나 이상을 포함할 것.,서버 장애로 서비스가 중단될 위험이 있다. 장애 발생 시 예비 서버로 전환한다.,RELAX,KEEP,서버 장애로 서비스가 중단될 위험이 있다.,선택 조건의 충족 여부를 판단하였다.,RULE_GENERATED,SEMANTIC,development
+S0243,G043,업무,위험 요인 항목을 포함할 것.,위험 요인 항목을 포함할 것.,서버 장애로 서비스가 중단될 위험이 있다. 장애 발생 시 예비 서버로 전환한다.,UNCHANGED,KEEP,서버 장애로 서비스가 중단될 위험이 있다.,기존 단일 조건의 충족 여부를 판단하였다.,RULE_GENERATED,SEMANTIC,development
+S0244,G043,업무,,대응 방안 항목을 포함할 것.,서버 장애로 서비스가 중단될 위험이 있다. 장애 발생 시 예비 서버로 전환한다.,ADD,KEEP,장애 발생 시 예비 서버로 전환한다.,추가된 조건의 관련 내용 존재 여부를 판단하였다.,RULE_GENERATED,SEMANTIC,development
+S0245,G043,업무,,복구 소요 시간을 명시할 것.,서버 장애로 서비스가 중단될 위험이 있다. 장애 발생 시 예비 서버로 전환한다.,ADD,ADD_CONTENT,,새로운 요구사항의 관련 내용이 누락되었다.,RULE_GENERATED,SEMANTIC,development
+S0246,G043,업무,위험 요인 항목을 포함할 것.,,서버 장애로 서비스가 중단될 위험이 있다. 장애 발생 시 예비 서버로 전환한다.,DELETE,NOT_REQUIRED,,기존 요구사항이 삭제되었다.,RULE_GENERATED,SEMANTIC,development
+S0247,G044,업무,업무 진행 상황 항목을 포함할 것.,업무 진행 상황 및 향후 계획 항목을 모두 포함할 것.,해당 문서의 세부 내용은 추후 작성할 예정이다.,STRENGTHEN,ADD_CONTENT,,두 조건 모두 관련 내용이 누락되었다.,RULE_GENERATED,SEMANTIC,development
+S0248,G044,업무,업무 진행 상황 항목을 포함할 것.,업무 진행 상황 또는 향후 계획 중 하나 이상을 포함할 것.,해당 문서의 세부 내용은 추후 작성할 예정이다.,RELAX,ADD_CONTENT,,선택 조건의 충족 여부를 판단하였다.,RULE_GENERATED,SEMANTIC,development
+S0249,G044,업무,업무 진행 상황 항목을 포함할 것.,업무 진행 상황 항목을 포함할 것.,해당 문서의 세부 내용은 추후 작성할 예정이다.,UNCHANGED,ADD_CONTENT,,기존 단일 조건의 충족 여부를 판단하였다.,RULE_GENERATED,SEMANTIC,development
+S0250,G044,업무,,향후 계획 항목을 포함할 것.,해당 문서의 세부 내용은 추후 작성할 예정이다.,ADD,ADD_CONTENT,,추가된 조건의 관련 내용 존재 여부를 판단하였다.,RULE_GENERATED,SEMANTIC,development
+S0251,G044,업무,,예산 집행 현황을 포함할 것.,해당 문서의 세부 내용은 추후 작성할 예정이다.,ADD,ADD_CONTENT,,새로운 요구사항의 관련 내용이 누락되었다.,RULE_GENERATED,SEMANTIC,development
+S0252,G044,업무,업무 진행 상황 항목을 포함할 것.,,해당 문서의 세부 내용은 추후 작성할 예정이다.,DELETE,NOT_REQUIRED,,기존 요구사항이 삭제되었다.,RULE_GENERATED,SEMANTIC,development

@@ -1,0 +1,42 @@
+{
+    "project": "LLM 기반 제출물 수정사항 탐지 시스템",
+    "language": "Korean",
+    "data_source": "Synthetic and rule-generated data",
+    "seed": 42,
+    "total_samples": 316,
+    "total_groups": 60,
+    "python_version": "3.13.16",
+    "libraries": {
+        "numpy": "2.4.6",
+        "pandas": "2.2.3",
+        "torch": "2.14.1+cu130",
+        "scikit-learn": "1.6.1",
+        "matplotlib": "3.10.0"
+    },
+    "files": {
+        "dataset_full": {
+            "path": "nlp_project_artifacts/data/dataset_full.csv",
+            "samples": 316,
+            "groups": 60,
+            "sha256": "16bd1eec5f281ad33dc813706fdf5cee64937198ea81f7a8d9f3b2f62d47b4b5"
+        },
+        "dataset_development": {
+            "path": "nlp_project_artifacts/data/dataset_development.csv",
+            "samples": 192,
+            "groups": 34,
+            "sha256": "658a41eee54b77afb8ba338a297584e86e7a34d692ed1b038bf946a499ff5fcb"
+        },
+        "dataset_validation": {
+            "path": "nlp_project_artifacts/data/dataset_validation.csv",
+            "samples": 60,
+            "groups": 10,
+            "sha256": "c4a652c3dfcf886cec5d5644e360a492abe24050171ddc3cc53e5ff699f659eb"
+        },
+        "dataset_test": {
+            "path": "nlp_project_artifacts/data/dataset_test.csv",
+            "samples": 64,
+            "groups": 16,
+            "sha256": "dd19239a4a60506a5601232369a3ba30d8612817d994a0940b53892857331bf3"
+        }
+    }
+}
